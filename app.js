@@ -807,10 +807,12 @@
         }
 
         document.addEventListener('DOMContentLoaded', () => {
-            // Only an explicit toggle choice (langPref) redirects; crawlers and
-            // first-time visitors always get the language of the URL they opened.
+            // An explicit toggle choice (langPref) redirects. With no choice yet,
+            // a Portuguese browser opening an EN page goes to /pt/ (the site targets
+            // Brazil). Crawlers (English) get the language of the URL they opened.
             let pref = null;
             try { pref = localStorage.getItem('langPref'); } catch (e) {}
+            if (!pref && pageLang === 'en' && /^pt\b/i.test(navigator.language || '')) pref = 'pt';
             if (pref && pref !== pageLang && translations[pref] && canNavigateLang) {
                 location.replace(langUrl(pref));
                 return;
