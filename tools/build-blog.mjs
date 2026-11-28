@@ -1,0 +1,306 @@
+#!/usr/bin/env node
+// Builds the Portuguese-only blog under /pt/blog/ from _content/blog/*.md.
+//
+// Usage (from the repo root):  node tools/build-blog.mjs && node tools/build-pt.mjs
+// (build-pt.mjs adds the blog pages to sitemap.xml.)
+//
+// Source format: YAML-ish front matter (seo_title, meta_description, slug, date,
+// palavra_chave_principal, palavras_chave_secundarias) + a small Markdown subset:
+// # / ## / ### headings, paragraphs, **bold**, `code`, [links](url), - lists,
+// 1. lists and --- rules. Everything after the last --- is rendered as the CTA box.
+// The _content folder starts with "_" so GitHub Pages (Jekyll) does not publish it.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const SRC = path.join(ROOT, '_content', 'blog');
+const OUT = path.join(ROOT, 'pt', 'blog');
+const SITE = 'https://mancan.digital/';
+const BOOKING = '../agendar.html';
+const MONTHS = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const escAttr = (s) => esc(s).replace(/"/g, '&quot;');
+const fmtDate = (iso) => {
+    const [y, m, d] = iso.split('-').map(Number);
+    return `${d} de ${MONTHS[m - 1]} de ${y}`;
+};
+
+function parse(file) {
+    const raw = fs.readFileSync(file, 'utf8');
+    const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+    if (!m) throw new Error(`No front matter in ${file}`);
+    const meta = {};
+    for (const line of m[1].split('\n')) {
+        const kv = line.match(/^([\w_]+):\s*(.*)$/);
+        if (kv) meta[kv[1]] = kv[2].replace(/^"(.*)"$/, '$1');
+    }
+    for (const k of ['seo_title', 'meta_description', 'slug', 'date']) {
+        if (!meta[k]) throw new Error(`Missing ${k} in ${file}`);
+    }
+    let file_ = path.posix.basename(meta.slug);
+    if (!file_.endsWith('.html')) file_ += '.html';
+    return { meta, body: m[2].replace(/<!--[\s\S]*?-->/g, '').trim(), file: file_ };
+}
+
+// Inline Markdown -> HTML. Site links to the booking page become relative.
+function inline(text) {
+    let s = esc(text);
+    s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
+    s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (all, label, url) => {
+        let href = url.replace(/&amp;/g, '&');
+        if (href === SITE + 'pt/agendar.html') href = BOOKING;
+        const ext = /^https?:/.test(href) ? ' target="_blank" rel="noopener"' : '';
+        return `<a href="${escAttr(href)}"${ext}>${label}</a>`;
+    });
+    return s;
+}
+
+function render(md) {
+    const lines = md.split('\n');
+    const out = [];
+    let para = [];
+    let list = null; // { tag, items }
+    const flushPara = () => {
+        if (para.length) out.push(`<p>${inline(para.join(' '))}</p>`);
+        para = [];
+    };
+    const flushList = () => {
+        if (list) out.push(`<${list.tag}>\n${list.items.map((i) => `    <li>${inline(i)}</li>`).join('\n')}\n</${list.tag}>`);
+        list = null;
+    };
+    for (const line of lines) {
+        const t = line.trim();
+        let m;
+        if (!t) {
+            flushPara();
+            flushList();
+        } else if ((m = t.match(/^(#{1,3})\s+(.*)$/))) {
+            flushPara();
+            flushList();
+            const level = m[1].length;
+            out.push(`<h${level}>${inline(m[2])}</h${level}>`);
+        } else if (/^-{3,}$/.test(t)) {
+            flushPara();
+            flushList();
+            out.push('<hr />');
+        } else if ((m = t.match(/^[-*]\s+(.*)$/)) || (m = t.match(/^\d+\.\s+(.*)$/))) {
+            flushPara();
+            const tag = /^\d/.test(t) ? 'ol' : 'ul';
+            if (list && list.tag !== tag) flushList();
+            if (!list) list = { tag, items: [] };
+            list.items.push(m[1]);
+        } else {
+            flushList();
+            para.push(t);
+        }
+    }
+    flushPara();
+    flushList();
+    return out.join('\n');
+}
+
+function splitPost(body) {
+    // H1 = page title; everything after the last --- = CTA text.
+    const lines = body.split('\n');
+    const h1Idx = lines.findIndex((l) => /^#\s+/.test(l));
+    if (h1Idx < 0) throw new Error('Post has no # title');
+    const h1 = lines[h1Idx].replace(/^#\s+/, '').trim();
+    lines.splice(h1Idx, 1);
+    let lastHr = -1;
+    lines.forEach((l, i) => {
+        if (/^-{3,}\s*$/.test(l.trim())) lastHr = i;
+    });
+    let cta = '';
+    let main = lines;
+    if (lastHr >= 0) {
+        cta = lines.slice(lastHr + 1).join('\n').trim();
+        main = lines.slice(0, lastHr);
+    }
+    return { h1, main: main.join('\n').trim(), cta };
+}
+
+function page({ title, description, canonical, ogType, jsonLd, content }) {
+    return `<!DOCTYPE html>
+<!-- Generated by tools/build-blog.mjs from _content/blog/. Do not edit by hand: edit the Markdown source and re-run the script. -->
+<html lang="pt-BR" data-pt-only>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>${esc(title)}</title>
+    <meta name="description" content="${escAttr(description)}" />
+    <link rel="canonical" href="${canonical}" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="${ogType}" />
+    <meta property="og:site_name" content="mancan.digital" />
+    <meta property="og:title" content="${escAttr(title)}" />
+    <meta property="og:description" content="${escAttr(description)}" />
+    <meta property="og:url" content="${canonical}" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="${SITE}og-image.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${escAttr(title)}" />
+    <meta name="twitter:description" content="${escAttr(description)}" />
+    <meta name="twitter:image" content="${SITE}og-image.png" />
+
+    <script type="application/ld+json">
+${JSON.stringify(jsonLd, null, 4).replace(/^/gm, '    ')}
+    </script>
+
+    <link rel="icon" type="image/png" href="../../logo-symbol.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body class="antialiased">
+    <div class="shell">
+        <nav class="site-nav">
+            <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                <div class="flex items-center justify-between gap-4 h-[4.5rem]">
+                    <a href="../index.html" class="flex items-center gap-3">
+                        <span class="brand-mark"><img src="../../logo-symbol.png" alt="mancan.digital" class="w-full h-full object-contain" /></span>
+                        <span class="brand-wordmark">mancan<span class="text-muted-2">.digital</span></span>
+                    </a>
+                    <div class="desktop-nav hidden md:flex items-center gap-7">
+                        <a href="../index.html#about" class="nav-link" data-i18n="nav-about">Sobre</a>
+                        <a href="../index.html#services" class="nav-link" data-i18n="nav-services">Serviços</a>
+                        <a href="../index.html#products" class="nav-link" data-i18n="nav-products">Produtos</a>
+                        <a href="index.html" class="nav-link">Blog</a>
+                        <a href="../index.html#contact" class="nav-link" data-i18n="nav-contact">Contato</a>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <a href="${BOOKING}" class="btn-primary desktop-mobile-hide !px-4 !py-2.5 !text-[0.85rem]" data-i18n="nav-book">Agendar conversa</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+${content}
+        </main>
+
+        <footer class="border-t border-white/[0.06]">
+            <div class="max-w-6xl mx-auto px-6 sm:px-8 py-10 flex flex-wrap justify-between gap-4 items-center">
+                <span class="footer-link" data-i18n="footer-copy">© 2026 mancan.digital — sede no brasil, disponível no mundo todo.</span>
+                <div class="flex flex-wrap gap-5">
+                    <a href="index.html" class="footer-link">Blog</a>
+                    <a href="../pricing.html" class="footer-link" data-i18n="foot-pricing">Preços</a>
+                    <a href="../terms.html" class="footer-link" data-i18n="foot-terms">Termos</a>
+                    <a href="../privacy.html" class="footer-link" data-i18n="foot-privacy">Privacidade</a>
+                    <a href="../refunds.html" class="footer-link" data-i18n="foot-refunds">Reembolsos</a>
+                </div>
+            </div>
+        </footer>
+
+        <div class="mobile-cta-bar">
+            <div class="grid grid-cols-2 gap-3">
+                <a href="mailto:info@mancan.digital" class="btn-secondary !py-2.5 !text-[0.85rem]">info@mancan.digital</a>
+                <a href="${BOOKING}" class="btn-primary !py-2.5 !text-[0.85rem]" data-i18n="nav-book">Agendar conversa</a>
+            </div>
+        </div>
+    </div>
+    <script src="../../app.js"></script>
+</body>
+</html>
+`;
+}
+
+const ORG = { '@type': 'Organization', name: 'mancan.digital', url: SITE, logo: { '@type': 'ImageObject', url: SITE + 'logo-symbol.png' } };
+
+const posts = fs
+    .readdirSync(SRC)
+    .filter((f) => f.endsWith('.md'))
+    .sort()
+    .map((f) => parse(path.join(SRC, f)));
+
+fs.mkdirSync(OUT, { recursive: true });
+// Remove stale generated pages so deleted/renamed posts don't linger.
+for (const f of fs.readdirSync(OUT)) {
+    if (f.endsWith('.html')) fs.unlinkSync(path.join(OUT, f));
+}
+
+for (const p of posts) {
+    const { h1, main, cta } = splitPost(p.body);
+    const url = SITE + 'pt/blog/' + p.file;
+    const keywords = [p.meta.palavra_chave_principal, p.meta.palavras_chave_secundarias].filter(Boolean).join(', ');
+    p.h1 = h1;
+    p.url = url;
+    const jsonLd = {
+        '@context': 'https://schema.org',
+        '@type': 'BlogPosting',
+        headline: h1,
+        description: p.meta.meta_description,
+        datePublished: p.meta.date,
+        dateModified: p.meta.date,
+        inLanguage: 'pt-BR',
+        mainEntityOfPage: url,
+        image: SITE + 'og-image.png',
+        ...(keywords ? { keywords } : {}),
+        author: ORG,
+        publisher: ORG,
+    };
+    const content = `            <article class="max-w-6xl mx-auto px-6 sm:px-8 pt-14 pb-16">
+                <div class="post">
+                    <a href="index.html" class="post-meta hover:text-[var(--accent-soft)]">← Blog</a>
+                    <h1 class="text-3xl sm:text-[2.6rem] font-bold leading-tight mt-5 mb-4">${inline(h1)}</h1>
+                    <div class="post-meta mb-10">${fmtDate(p.meta.date)} · mancan.digital</div>
+${render(main).replace(/^/gm, '                    ')}
+                </div>
+                <div class="post-cta">
+${cta ? `                    <p>${inline(cta)}</p>\n` : ''}                    <a href="${BOOKING}" class="btn-primary">Agendar conversa de 30 min</a>
+                </div>
+            </article>`;
+    fs.writeFileSync(
+        path.join(OUT, p.file),
+        page({ title: p.meta.seo_title, description: p.meta.meta_description, canonical: url, ogType: 'article', jsonLd, content })
+    );
+    console.log('pt/blog/' + p.file);
+}
+
+// Blog index.
+const indexUrl = SITE + 'pt/blog/';
+const indexDesc = 'Artigos práticos sobre automação de processos, integrações e software sob medida para pequenas e médias empresas.';
+const cards = posts
+    .map(
+        (p) => `                    <a href="${p.file}" class="blog-card">
+                        <div class="post-meta mb-3">${fmtDate(p.meta.date)}</div>
+                        <h2 class="text-xl font-semibold leading-snug mb-3">${inline(p.h1)}</h2>
+                        <p class="text-[0.92rem] text-muted font-display leading-relaxed">${esc(p.meta.meta_description)}</p>
+                    </a>`
+    )
+    .join('\n');
+const indexContent = `            <div class="max-w-6xl mx-auto px-6 sm:px-8 pt-16 pb-16">
+                <div class="section-label mb-4">Blog</div>
+                <h1 class="hero-title mb-5">Automação na prática.</h1>
+                <p class="hero-sub mb-10">${indexDesc} Ideias concretas que você pode aplicar — com ou sem a nossa ajuda.</p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-[18px]">
+${cards}
+                </div>
+            </div>`;
+fs.writeFileSync(
+    path.join(OUT, 'index.html'),
+    page({
+        title: 'Blog — mancan.digital',
+        description: indexDesc,
+        canonical: indexUrl,
+        ogType: 'website',
+        jsonLd: {
+            '@context': 'https://schema.org',
+            '@type': 'Blog',
+            name: 'Blog — mancan.digital',
+            url: indexUrl,
+            inLanguage: 'pt-BR',
+            publisher: ORG,
+            blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.h1, url: p.url, datePublished: p.meta.date })),
+        },
+        content: indexContent,
+    })
+);
+console.log('pt/blog/index.html');

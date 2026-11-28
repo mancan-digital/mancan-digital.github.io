@@ -235,6 +235,16 @@ function buildSitemap() {
             );
         }
     }
+    // Portuguese-only blog pages (built by tools/build-blog.mjs): no alternates.
+    const blogDir = path.join(ROOT, 'pt', 'blog');
+    if (fs.existsSync(blogDir)) {
+        const files = fs.readdirSync(blogDir).filter((f) => f.endsWith('.html')).sort();
+        for (const f of files) {
+            const loc = SITE + 'pt/blog/' + (f === 'index.html' ? '' : f);
+            const freq = f === 'index.html' ? 'weekly' : 'monthly';
+            entries.push(`  <url>\n    <loc>${loc}</loc>\n    <changefreq>${freq}</changefreq>\n    <priority>0.7</priority>\n  </url>`);
+        }
+    }
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n' +
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n' +

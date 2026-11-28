@@ -885,7 +885,9 @@
             let pref = null;
             try { pref = localStorage.getItem('langPref'); } catch (e) {}
             if (!pref && pageLang === 'en' && /^pt\b/i.test(navigator.language || '')) pref = 'pt';
-            if (pref && pref !== pageLang && translations[pref] && canNavigateLang) {
+            // Portuguese-only pages (the blog) have no EN twin: never redirect them.
+            const ptOnly = document.documentElement.hasAttribute('data-pt-only');
+            if (!ptOnly && pref && pref !== pageLang && translations[pref] && canNavigateLang) {
                 location.replace(langUrl(pref));
                 return;
             }
