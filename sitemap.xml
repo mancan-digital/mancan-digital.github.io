@@ -1,37 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mancan.digital/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mancan.digital/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/" />
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://mancan.digital/products/soundlock.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/products/soundlock.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/products/soundlock.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/products/soundlock.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mancan.digital/pt/products/soundlock.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/products/soundlock.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/products/soundlock.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/products/soundlock.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mancan.digital/products/cenna.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/products/cenna.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/products/cenna.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/products/cenna.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mancan.digital/pt/products/cenna.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/products/cenna.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/products/cenna.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/products/cenna.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mancan.digital/pricing.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/pricing.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mancan.digital/pt/pricing.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/pricing.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/pricing.html" />
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mancan.digital/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/terms.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/terms.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/terms.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mancan.digital/pt/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/terms.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/terms.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/terms.html" />
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://mancan.digital/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/privacy.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mancan.digital/pt/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/privacy.html" />
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://mancan.digital/refunds.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/refunds.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/refunds.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/refunds.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mancan.digital/pt/refunds.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/refunds.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/refunds.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/refunds.html" />
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
