@@ -30,17 +30,31 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
+      "@type": "ProfessionalService",
       "name": "mancan.digital",
       "url": "https://mancan.digital/",
       "logo": "https://mancan.digital/logo-symbol.png",
+      "image": "https://mancan.digital/og-image.png",
       "email": "info@mancan.digital",
       "description": "Technology consulting that automates operations, builds custom systems, and turns AI into business results.",
+      "address": { "@type": "PostalAddress", "addressCountry": "BR" },
+      "areaServed": [{ "@type": "Country", "name": "Brazil" }, "Worldwide"],
+      "knowsLanguage": ["pt-BR", "en"],
+      "knowsAbout": ["Process automation", "RPA", "AI integration", "Custom software development", "Systems integration", "Digital transformation consulting"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulting & Strategy", "description": "Digital transformation planning, systems assessment, solution architecture." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automation & AI", "description": "RPA and workflow automation, AI integration, process optimization." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Software Delivery", "description": "Full-stack web applications, desktop and internal tools, cloud-native platforms." } }
+        ]
+      },
       "sameAs": ["https://github.com/mancan-digital"]
     }
     </script>
 
-    <link rel="icon" type="image/x-icon" href="logo-symbol.png" />
+    <link rel="icon" type="image/png" href="logo-symbol.png" />
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -348,7 +362,8 @@
                             </ul>
                             <div class="flex flex-wrap gap-3 mt-auto">
                                 <a href="products/cenna.html" class="btn-primary !px-4 !py-2.5 !text-[0.85rem]" data-i18n="prod-cenna-details">View details</a>
-                                <a href="https://github.com/lucasmancan/Cenna/releases/latest" class="btn-secondary !px-4 !py-2.5 !text-[0.85rem]" data-i18n="prod-cenna-cta">Download</a>
+                                <a href="https://github.com/lucasmancan/Cenna/releases/latest" target="_blank" rel="noopener" class="btn-secondary !px-4 !py-2.5 !text-[0.85rem]" data-i18n="prod-cenna-cta">Download</a>
+                                <a href="https://github.com/lucasmancan/Cenna" target="_blank" rel="noopener" class="btn-secondary !px-4 !py-2.5 !text-[0.85rem]" data-i18n="prod-cenna-cta-github">View on GitHub</a>
                             </div>
                         </article>
                     </div>
