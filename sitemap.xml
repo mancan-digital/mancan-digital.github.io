@@ -66,6 +66,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mancan.digital/agendar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/agendar.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/agendar.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/agendar.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mancan.digital/pt/agendar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/agendar.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/agendar.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mancan.digital/agendar.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://mancan.digital/terms.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mancan.digital/terms.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mancan.digital/pt/terms.html" />

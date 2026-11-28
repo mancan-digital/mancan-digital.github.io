@@ -44,6 +44,13 @@ const PAGES = {
         changefreq: 'monthly',
         priority: '0.6',
     },
+    'agendar.html': {
+        title: 'Agende uma conversa de 30 minutos — mancan.digital',
+        description:
+            'Agende uma conversa de diagnóstico gratuita de 30 minutos com a mancan.digital: automação de processos, integração com IA e software sob medida para pequenas e médias empresas em todo o Brasil.',
+        changefreq: 'monthly',
+        priority: '0.9',
+    },
     'terms.html': {
         title: 'Termos de Serviço — mancan.digital',
         description: 'Termos de Serviço dos produtos e serviços da mancan.digital.',
@@ -72,6 +79,7 @@ const ATTR_PT = {
     'Cenna app icon': 'Ícone do app Cenna',
     'Cenna settings and capture workflow': 'Configurações e fluxo de captura do Cenna',
     'SoundLock app icon': 'Ícone do app SoundLock',
+    'Booking calendar': 'Agenda de horários',
 };
 
 // ---------------------------------------------------------------------------
