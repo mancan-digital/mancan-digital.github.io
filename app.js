@@ -128,7 +128,7 @@
                 'about-stat-2-label': 'Delivery model',
                 'about-stat-2-value': 'Advisory + build',
                 'capabilities-tag': 'Capabilities',
-                'capabilities-title': 'A capability matrix that covers advisory, automation, delivery, and compliance.',
+                'capabilities-title': 'Four ways we help, one partner.',
                 'capabilities-desc': 'Three capability areas: strategy, automation, and custom software delivery.',
                 'cap-1-kicker': 'Cluster 01',
                 'cap-1-title': 'Consulting & Strategy',
@@ -161,7 +161,7 @@
                 'cap-4-item-2': 'Insurance regulation: SUSEP, AML/KYC, DORA',
                 'cap-4-item-3': 'Compliance automation and audit trails',
                 'cap-4-fit': 'Best for: insurers and companies of any size facing audits and regulators',
-                'cap-4-more': 'Explore compliance services',
+                'cap-4-more': 'See services',
                 'engagement-label': 'Engagement formats',
                 'engagement-1': 'Advisory',
                 'engagement-2': 'Project delivery',
@@ -558,7 +558,7 @@
                 'about-stat-2-label': 'Modelo de entrega',
                 'about-stat-2-value': 'Consultoria + build',
                 'capabilities-tag': 'Capacidades',
-                'capabilities-title': 'Uma matriz de capacidades que cobre consultoria, automação, entrega e compliance.',
+                'capabilities-title': 'Quatro frentes, um só parceiro.',
                 'capabilities-desc': 'Três áreas principais: estratégia, automação e entrega de software sob medida.',
                 'cap-1-kicker': 'Cluster 01',
                 'cap-1-title': 'Consultoria e Estratégia',
@@ -591,7 +591,7 @@
                 'cap-4-item-2': 'Regulação de seguros: SUSEP, PLD/FT, DORA',
                 'cap-4-item-3': 'Automação de compliance e trilhas de auditoria',
                 'cap-4-fit': 'Ideal para: seguradoras e empresas de qualquer porte diante de auditorias e reguladores',
-                'cap-4-more': 'Conheça os serviços de compliance',
+                'cap-4-more': 'Ver serviços',
                 'engagement-label': 'Formatos de atuação',
                 'engagement-1': 'Consultoria',
                 'engagement-2': 'Entrega de projeto',
@@ -993,6 +993,98 @@
             );
         }
 
+        function initDeck() {
+            if (!document.body.classList.contains('deck')) return;
+            const slides = [...document.querySelectorAll('.slide')];
+            const deckMq = matchMedia('(min-width: 900px) and (min-height: 640px)');
+            const navH = () => document.querySelector('.site-nav').offsetHeight;
+            const motion = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+            const pad = (n) => String(n).padStart(2, '0');
+            let lockedUntil = 0;
+            const go = (i) => {
+                const slide = slides[Math.max(0, Math.min(slides.length - 1, i))];
+                window.scrollTo({ top: slide.getBoundingClientRect().top + window.scrollY - navH(), behavior: motion() });
+                lockedUntil = Date.now() + 800;
+            };
+
+            const nav = document.createElement('nav');
+            nav.className = 'deck-dots';
+            nav.setAttribute('aria-label', pageLang === 'pt' ? 'Seções' : 'Sections');
+            const dots = slides.map((slide, i) => {
+                const b = document.createElement('button');
+                b.type = 'button';
+                const label = slide.querySelector('.section-label')?.textContent.trim() || 'mancan.digital';
+                b.setAttribute('aria-label', label);
+                b.title = label;
+                b.addEventListener('click', () => go(i));
+                nav.appendChild(b);
+                return b;
+            });
+            const count = document.createElement('div');
+            count.className = 'deck-count';
+            count.setAttribute('aria-hidden', 'true');
+            nav.appendChild(count);
+            document.body.appendChild(nav);
+
+            let current = 0;
+            const setCurrent = (i) => {
+                current = i;
+                slides.forEach((s, j) => s.classList.toggle('is-current', j === i));
+                dots.forEach((d, j) => d.setAttribute('aria-current', String(j === i)));
+                count.innerHTML = `<b>${pad(i + 1)}</b> / ${pad(slides.length)}`;
+            };
+            setCurrent(0);
+            const io = new IntersectionObserver(
+                (entries) => entries.forEach((e) => e.isIntersecting && setCurrent(slides.indexOf(e.target))),
+                { rootMargin: '-50% 0px -50% 0px' }
+            );
+            slides.forEach((s) => io.observe(s));
+
+            // A slide taller than the screen scrolls natively until its edge is reached.
+            const atEdge = (down) => {
+                const r = slides[current].getBoundingClientRect();
+                return down ? r.bottom <= innerHeight + 2 : r.top >= navH() - 2;
+            };
+            const step = (down) => {
+                const next = current + (down ? 1 : -1);
+                if (next < 0 || next >= slides.length) return false;
+                go(next);
+                return true;
+            };
+
+            // Mouse wheels move one slide per notch. Trackpads keep native scrolling,
+            // and CSS scroll-snap settles them on a slide when the gesture ends.
+            let lastTrackpad = 0;
+            window.addEventListener(
+                'wheel',
+                (e) => {
+                    if (!deckMq.matches || e.ctrlKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+                    const notch = e.deltaMode === 1 || (e.wheelDeltaY && Math.abs(e.wheelDeltaY) % 120 === 0);
+                    if (!notch || Date.now() - lastTrackpad < 400) {
+                        lastTrackpad = Date.now();
+                        return;
+                    }
+                    if (Date.now() < lockedUntil) {
+                        e.preventDefault();
+                        return;
+                    }
+                    const down = e.deltaY > 0;
+                    if (!atEdge(down)) return;
+                    if (step(down)) e.preventDefault();
+                },
+                { passive: false }
+            );
+
+            document.addEventListener('keydown', (e) => {
+                if (!deckMq.matches || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+                if (e.target.closest('input, textarea, select, [contenteditable]')) return;
+                const down = e.key === 'ArrowDown' || e.key === 'PageDown';
+                const up = e.key === 'ArrowUp' || e.key === 'PageUp';
+                if ((!down && !up) || !atEdge(down)) return;
+                if (step(down)) e.preventDefault();
+            });
+        }
+
         function showToast(message) {
             let toast = document.getElementById('copy-toast');
             if (!toast) {
@@ -1043,4 +1135,5 @@
             initSmoothScroll();
             initActiveNav();
             initEmailCopy();
+            initDeck();
         });

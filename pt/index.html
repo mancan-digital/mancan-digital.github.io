@@ -60,7 +60,6 @@
     </script>
 
     <link rel="icon" type="image/png" href="../logo-symbol.png" />
-    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -68,8 +67,9 @@
         rel="stylesheet"
     />
     <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../tw.css" />
 </head>
-<body>
+<body class="deck">
     <div class="shell">
         <nav class="site-nav">
             <div class="max-w-6xl mx-auto px-6 sm:px-8">
@@ -131,7 +131,7 @@
         </div>
 
         <!-- HERO -->
-        <header>
+        <header class="slide">
             <div class="max-w-6xl mx-auto px-6 sm:px-8 pt-16 pb-14">
                 <div class="hero-grid">
                     <div class="fade-in">
@@ -246,7 +246,7 @@
             </svg>
 
             <!-- POSITIONING -->
-            <section id="about" class="border-t border-white/[0.06]">
+            <section id="about" class="slide border-t border-white/[0.06]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 py-16">
                     <div class="grid lg:grid-cols-[1fr_1.1fr] gap-12 items-center">
                         <div class="fade-in">
@@ -284,12 +284,12 @@
             </section>
 
             <!-- CAPABILITIES -->
-            <section id="services" class="border-t border-white/[0.06]">
+            <section id="services" class="slide border-t border-white/[0.06]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 py-16">
                     <div class="section-label mb-3 fade-in" data-i18n="capabilities-tag">Capacidades</div>
-                    <h2 class="text-3xl sm:text-4xl font-semibold leading-tight max-w-3xl mb-10 fade-in" data-i18n="capabilities-title">Uma matriz de capacidades que cobre consultoria, automação, entrega e compliance.</h2>
+                    <h2 class="text-3xl sm:text-4xl font-semibold leading-tight max-w-3xl mb-10 fade-in" data-i18n="capabilities-title">Quatro frentes, um só parceiro.</h2>
                     <div class="bento fade-in">
-                        <article class="tile tile-wide">
+                        <article class="tile">
                             <div class="tile-art flow-art">
                                 <div class="flow-meta" data-i18n="v-flow-meta">fluxo de exemplo · roda 24/7</div>
                                 <ol class="flow">
@@ -300,7 +300,6 @@
                                 </ol>
                             </div>
                             <h3 data-i18n="cap-2-title">Automação e IA</h3>
-                            <p data-i18n="cap-2-desc">Reduza atrito operacional com automação prática e IA.</p>
                             <div class="chips"><span data-i18n="cap-2-item-1">RPA e automação de workflow</span><span data-i18n="cap-2-item-2">Integração com IA</span><span data-i18n="cap-2-item-3">Otimização de processos</span></div>
                         </article>
                         <article class="tile">
@@ -319,7 +318,6 @@
                                 <g fill="rgba(255,255,255,0.25)"><rect x="110" y="30" width="40" height="4" rx="2" fill="rgba(255,255,255,0.8)"></rect><rect x="42" y="104" width="36" height="4" rx="2"></rect><rect x="112" y="104" width="36" height="4" rx="2" fill="#9ec2ff"></rect><rect x="182" y="104" width="36" height="4" rx="2"></rect></g>
                             </svg>
                             <h3 data-i18n="cap-1-title">Consultoria e Estratégia</h3>
-                            <p data-i18n="cap-1-desc">Defina os sistemas certos, as prioridades e o caminho de execução.</p>
                             <div class="chips"><span data-i18n="cap-1-item-1">Planejamento de transformação digital</span><span data-i18n="cap-1-item-2">Avaliação de sistemas</span><span data-i18n="cap-1-item-3">Arquitetura de solução</span></div>
                         </article>
                         <article class="tile">
@@ -334,10 +332,9 @@
                                 <rect x="88" y="52" width="82" height="6" rx="3" fill="rgba(255,255,255,0.3)"></rect>
                             </svg>
                             <h3 data-i18n="cap-3-title">Entrega de Software</h3>
-                            <p data-i18n="cap-3-desc">Construa sistemas sob medida para fluxos reais.</p>
                             <div class="chips"><span data-i18n="cap-3-item-1">Aplicações web full-stack</span><span data-i18n="cap-3-item-2">Ferramentas desktop e internas</span><span data-i18n="cap-3-item-3">Plataformas cloud-native</span></div>
                         </article>
-                        <article class="tile tile-wide">
+                        <article class="tile">
                             <div class="tile-art cp-art">
                                 <svg class="cp-shield" viewBox="0 0 100 124" aria-hidden="true">
                                     <path d="M50 4 94 20v36c0 30-20 50-44 62C26 106 6 86 6 56V20L50 4z" fill="rgba(123,92,255,0.12)" stroke="url(#g-brand)" stroke-width="2.5"></path>
@@ -350,17 +347,18 @@
                                     <li><span data-i18n="v-cp-audit">Trilha de auditoria</span><svg><use href="#i-check"/></svg></li>
                                 </ul>
                             </div>
-                            <h3 data-i18n="cap-4-title">Compliance e Riscos</h3>
-                            <p data-i18n="cap-4-desc">Transforme exigências regulatórias em controles, evidências e monitoramento automatizado.</p>
+                            <div class="tile-head">
+                                <h3 data-i18n="cap-4-title">Compliance e Riscos</h3>
+                                <a href="compliance.html" class="tile-link"><span data-i18n="cap-4-more">Ver serviços</span><svg><use href="#i-arrow"/></svg></a>
+                            </div>
                             <div class="chips"><span data-i18n="cap-4-item-1">Programas de privacidade LGPD / GDPR</span><span data-i18n="cap-4-item-2">Regulação de seguros: SUSEP, PLD/FT, DORA</span><span data-i18n="cap-4-item-3">Automação de compliance e trilhas de auditoria</span></div>
-                            <a href="compliance.html" class="tile-link"><span data-i18n="cap-4-more">Conheça os serviços de compliance</span><svg><use href="#i-arrow"/></svg></a>
                         </article>
                     </div>
                 </div>
             </section>
 
             <!-- HOW WE WORK -->
-            <section id="process" class="border-t border-white/[0.06]">
+            <section id="process" class="slide border-t border-white/[0.06]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 py-16">
                     <div class="section-label mb-3 fade-in" data-i18n="process-tag">Como Trabalhamos</div>
                     <h2 class="text-3xl sm:text-4xl font-semibold leading-tight max-w-2xl mb-12 fade-in" data-i18n="process-title">Do diagnóstico ao sistema funcionando.</h2>
@@ -388,7 +386,7 @@
             </section>
 
             <!-- OUTCOMES -->
-            <section class="border-t border-white/[0.06]">
+            <section class="slide border-t border-white/[0.06]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 py-16">
                     <div class="section-label mb-3 fade-in" data-i18n="outcomes-tag">Resultados</div>
                     <h2 class="text-3xl sm:text-4xl font-semibold leading-tight max-w-3xl mb-10 fade-in" data-i18n="outcomes-title">Operação mais rápida, decisões melhores, base para crescer.</h2>
@@ -441,7 +439,7 @@
             </section>
 
             <!-- PRODUCTS -->
-            <section id="products" class="border-t border-white/[0.06]">
+            <section id="products" class="slide border-t border-white/[0.06]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 py-16">
                     <div class="section-label mb-3 fade-in" data-i18n="products-tag">Produtos</div>
                     <h2 class="text-3xl sm:text-4xl font-semibold leading-tight mb-10 fade-in" data-i18n="products-title">Produtos que criamos e lançamos por conta própria.</h2>
@@ -480,7 +478,7 @@
                         </article>
                         <article class="prod fade-in">
                             <div class="prod-shot">
-                                <img src="../products/assets/cenna-hero.png" alt="Configurações e fluxo de captura do Cenna" loading="lazy" width="1536" height="1024" />
+                                <img src="../products/assets/cenna-hero.webp" alt="Configurações e fluxo de captura do Cenna" loading="lazy" decoding="async" width="1280" height="853" />
                             </div>
                             <div class="prod-body">
                                 <div class="prod-kicker" data-i18n="prod-cenna-kicker">macOS · Captura e gravação</div>
@@ -497,7 +495,7 @@
             </section>
 
             <!-- BLOG -->
-            <section id="blog" class="border-t border-white/[0.06]">
+            <section id="blog" class="slide border-t border-white/[0.06]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 py-16">
                     <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
                         <div>
@@ -524,7 +522,7 @@
             </section>
 
             <!-- CONTACT -->
-            <section id="contact" class="border-t border-white/[0.06]">
+            <section id="contact" class="slide border-t border-white/[0.06]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 pt-16 pb-10">
                     <div class="cta-shell fade-in">
                         <div class="section-label justify-center mb-4" data-i18n="contact-tag">Inicie uma Conversa</div>
