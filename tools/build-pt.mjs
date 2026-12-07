@@ -44,6 +44,13 @@ const PAGES = {
         changefreq: 'monthly',
         priority: '0.6',
     },
+    'compliance.html': {
+        title: 'Compliance digital — mancan.digital',
+        description:
+            'Serviços de compliance digital e gestão de riscos para seguradoras e empresas de pequeno, médio e grande porte: LGPD/GDPR, segurança da informação, requisitos da SUSEP e DORA, e automação de compliance.',
+        changefreq: 'monthly',
+        priority: '0.8',
+    },
     'agendar.html': {
         title: 'Agende uma conversa de 30 minutos — mancan.digital',
         description:
@@ -198,6 +205,7 @@ function buildPt(enPath, enHtml, pt) {
             ['Consulting & Strategy', 1],
             ['Automation & AI', 2],
             ['Software Delivery', 3],
+            ['Compliance & Risk', 4],
         ];
         html = html.replace('"name": "Services",', '"name": "Serviços",');
         for (const [enName, n] of services) {
