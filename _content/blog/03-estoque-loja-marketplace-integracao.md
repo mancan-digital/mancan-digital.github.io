@@ -79,4 +79,4 @@ Em vários casos, o melhor é combinar os dois: conector pronto para o que é pa
 
 ---
 
-**Seu estoque não bate entre a loja e os marketplaces?** Na mancan.digital, integramos loja virtual, ERP e marketplaces para que estoque, pedidos e notas andem juntos. [Agende uma conversa de 30 minutos](https://mancan.digital/pt/agendar.html) e mapeamos juntos o seu fluxo.
+**Seu estoque não bate entre a loja e os marketplaces?** Na mancan.digital, integramos loja virtual, ERP e marketplaces para que estoque, pedidos e notas andem juntos. [Solicite uma conversa de 30 minutos](https://mancan.digital/pt/agendar.html) e mapeamos juntos o seu fluxo.

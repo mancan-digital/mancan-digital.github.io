@@ -75,4 +75,4 @@ O objetivo não é reduzir a equipe. É fazer com que pessoas qualificadas passe
 
 ---
 
-**Quer descobrir quais dessas tarefas dão mais retorno no seu escritório?** Na mancan.digital, ajudamos pequenas e médias empresas a tirar trabalho manual do dia a dia com automação, integrações e software sob medida. [Agende uma conversa de 30 minutos](https://mancan.digital/pt/agendar.html) e mapeamos juntos por onde começar.
+**Quer descobrir quais dessas tarefas dão mais retorno no seu escritório?** Na mancan.digital, ajudamos pequenas e médias empresas a tirar trabalho manual do dia a dia com automação, integrações e software sob medida. [Solicite uma conversa de 30 minutos](https://mancan.digital/pt/agendar.html) e mapeamos juntos por onde começar.

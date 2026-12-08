@@ -84,4 +84,4 @@ O mais importante: automação, aqui, não substitui a recepção. Ela tira da e
 
 ---
 
-**Quer fazer essa conta com os números reais da sua clínica?** Na mancan.digital, criamos fluxos de agendamento e lembretes integrados ao sistema que você já usa. [Agende uma conversa de 30 minutos](https://mancan.digital/pt/agendar.html) e vemos juntos onde estão os horários perdidos.
+**Quer fazer essa conta com os números reais da sua clínica?** Na mancan.digital, criamos fluxos de agendamento e lembretes integrados ao sistema que você já usa. [Solicite uma conversa de 30 minutos](https://mancan.digital/pt/agendar.html) e vemos juntos onde estão os horários perdidos.

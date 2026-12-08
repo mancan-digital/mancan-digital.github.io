@@ -176,7 +176,7 @@ ${JSON.stringify(jsonLd, null, 4).replace(/^/gm, '    ')}
                         <a href="../index.html#contact" class="nav-link" data-i18n="nav-contact">Contato</a>
                     </div>
                     <div class="flex items-center gap-3">
-                        <a href="${BOOKING}" class="btn-primary desktop-mobile-hide !px-4 !py-2.5 !text-[0.85rem]" data-i18n="nav-book">Agendar conversa</a>
+                        <a href="${BOOKING}" class="btn-primary desktop-mobile-hide !px-4 !py-2.5 !text-[0.85rem]" data-i18n="nav-book">Solicitar conversa</a>
                     </div>
                 </div>
             </div>
@@ -202,7 +202,7 @@ ${content}
         <div class="mobile-cta-bar">
             <div class="grid grid-cols-2 gap-3">
                 <a href="mailto:info@mancan.digital" class="btn-secondary !py-2.5 !text-[0.85rem]">info@mancan.digital</a>
-                <a href="${BOOKING}" class="btn-primary !py-2.5 !text-[0.85rem]" data-i18n="nav-book">Agendar conversa</a>
+                <a href="${BOOKING}" class="btn-primary !py-2.5 !text-[0.85rem]" data-i18n="nav-book">Solicitar conversa</a>
             </div>
         </div>
     </div>
@@ -254,7 +254,7 @@ for (const p of posts) {
 ${render(main).replace(/^/gm, '                    ')}
                 </div>
                 <div class="post-cta">
-${cta ? `                    <p>${inline(cta)}</p>\n` : ''}                    <a href="${BOOKING}" class="btn-primary">Agendar conversa de 30 min</a>
+${cta ? `                    <p>${inline(cta)}</p>\n` : ''}                    <a href="${BOOKING}" class="btn-primary">Solicitar conversa de 30 min</a>
                 </div>
             </article>`;
     fs.writeFileSync(
