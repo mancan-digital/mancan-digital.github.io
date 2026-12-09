@@ -91,31 +91,33 @@
                     <a href="index.html" class="post-meta hover:text-[var(--accent-soft)]">← Blog</a>
                     <h1 class="text-3xl sm:text-[2.6rem] font-bold leading-tight mt-5 mb-4">Estoque fora de sincronia entre loja e marketplace: como resolver com integração</h1>
                     <div class="post-meta mb-10">28 de novembro de 2026 · mancan.digital</div>
-                    <p>Vender em vários canais é uma das formas mais rápidas de crescer no e-commerce: loja virtual própria, Mercado Livre, Shopee, Amazon, Magalu, às vezes uma loja física. Mas cada canal novo traz o mesmo risco: <strong>o estoque de um canal não bate com o do outro.</strong></p>
-                    <p>O resultado é conhecido. Um produto esgota na loja física, mas continua à venda no marketplace. O cliente compra, a loja precisa cancelar, a reputação cai e, em alguns marketplaces, a conta pode até ser penalizada.</p>
+                    <p>Vender em vários canais é uma das formas mais rápidas de crescer no e-commerce: loja virtual própria, Mercado Livre, Shopee, Amazon, Magalu, às vezes uma loja física. Só que cada canal novo aumenta o risco de o estoque de um não bater com o do outro.</p>
+                    <p>Um produto esgota na loja física e continua à venda no marketplace. O cliente compra, a loja precisa cancelar, a reputação cai e, em alguns marketplaces, a conta pode até ser penalizada.</p>
                     <h2>Por que o estoque sai de sincronia</h2>
-                    <p>Quase sempre, o problema não é falta de cuidado da equipe. É a forma como os sistemas estão (ou não estão) conectados.</p>
-                    <p><strong>Atualização manual.</strong> Alguém ajusta o estoque em cada canal, à mão ou por planilha. Basta um dia corrido para os números divergirem.</p>
-                    <p><strong>Mais de uma "fonte da verdade".</strong> O ERP diz uma coisa, a loja virtual diz outra e o marketplace, uma terceira. Ninguém sabe qual está certa.</p>
-                    <p><strong>Atualização com atraso.</strong> Algumas integrações sincronizam de hora em hora ou uma vez por dia. Em dias de promoção, isso é tempo demais.</p>
-                    <p><strong>Kits, variações e depósitos.</strong> Um kit que usa três produtos, um item com cor e tamanho, estoque dividido entre depósito e loja: são casos em que integrações simples costumam falhar.</p>
-                    <p><strong>Devoluções e cancelamentos.</strong> O produto volta, mas o estoque não é devolvido ao sistema, ou é devolvido em um canal e não nos outros.</p>
-                    <h2>O princípio: uma única fonte da verdade</h2>
-                    <p>A solução começa por uma decisão simples: <strong>o estoque oficial mora em um único lugar</strong>, normalmente o ERP ou o sistema de gestão da empresa. Todos os canais passam a ler desse lugar e a avisá-lo quando vendem.</p>
-                    <p>Na prática, uma boa integração faz quatro coisas:</p>
+                    <p>Quase sempre a causa está na forma como os sistemas estão conectados, ou na falta de conexão entre eles. Os casos mais comuns:</p>
+                    <ul>
+                        <li>O estoque é ajustado em cada canal à mão ou por planilha. Basta um dia corrido para os números divergirem.</li>
+                        <li>Existe mais de uma "fonte da verdade": o ERP diz uma coisa, a loja virtual outra e o marketplace uma terceira, e ninguém sabe qual está certa.</li>
+                        <li>A atualização atrasa. Algumas integrações sincronizam de hora em hora ou uma vez por dia, o que é tempo demais em dia de promoção.</li>
+                        <li>Kits, variações e depósitos complicam a conta. Um kit que usa três produtos, um item com cor e tamanho ou um estoque dividido entre depósito e loja são casos em que integrações simples costumam falhar.</li>
+                        <li>Em devoluções e cancelamentos, o produto volta, mas o estoque não é devolvido ao sistema, ou é devolvido em um canal e não nos outros.</li>
+                    </ul>
+                    <h2>Uma única fonte da verdade</h2>
+                    <p>A solução começa por definir um único lugar para o estoque oficial, normalmente o ERP ou o sistema de gestão da empresa. Todos os canais passam a ler desse lugar e a avisá-lo quando vendem.</p>
+                    <p>Na prática, uma boa integração faz quatro coisas.</p>
                     <h3>1. Centraliza o estoque</h3>
                     <p>Toda venda, de qualquer canal, baixa o estoque no sistema central. Toda entrada de mercadoria, devolução ou ajuste também passa por ele.</p>
                     <h3>2. Atualiza todos os canais quase em tempo real</h3>
-                    <p>Quando o estoque muda no sistema central, a integração envia o novo saldo para a loja virtual e para cada marketplace. Sempre que a plataforma oferece notificações automáticas (webhooks), a atualização acontece em segundos, em vez de esperar a próxima rodada de sincronização.</p>
+                    <p>Quando o estoque muda no sistema central, a integração envia o novo saldo para a loja virtual e para cada marketplace. Se a plataforma oferece notificações automáticas (webhooks), a atualização acontece em segundos, sem esperar a próxima rodada de sincronização.</p>
                     <h3>3. Trata os casos difíceis</h3>
                     <p>Kits baixam o estoque de cada componente. Variações (cor, tamanho) são mapeadas uma a uma entre os canais. Estoque em mais de um depósito é somado ou separado conforme a regra de cada canal.</p>
                     <h3>4. Avisa quando algo dá errado</h3>
-                    <p>Integrações falham: uma API fora do ar, um anúncio pausado, um código de produto diferente entre sistemas. Em vez de descobrir isso pela reclamação do cliente, a equipe recebe um alerta e uma lista do que não sincronizou.</p>
-                    <h2>Estoque de segurança: a margem que evita o cancelamento</h2>
-                    <p>Mesmo com uma boa integração, existe um pequeno intervalo entre a venda e a atualização de todos os canais. Para produtos com pouco estoque ou muita saída, vale definir um <strong>estoque de segurança</strong>: por exemplo, anunciar no marketplace só até restarem duas unidades, mantendo essas últimas para a loja própria.</p>
-                    <p>É uma regra simples, configurável por produto ou por canal, que reduz bastante o risco de vender o que já acabou.</p>
+                    <p>Integrações falham: uma API fora do ar, um anúncio pausado, um código de produto diferente entre sistemas. A equipe recebe um alerta e uma lista do que não sincronizou, em vez de descobrir o problema pela reclamação do cliente.</p>
+                    <h2>Estoque de segurança</h2>
+                    <p>Mesmo com uma boa integração, existe um pequeno intervalo entre a venda e a atualização de todos os canais. Para produtos com pouco estoque ou muita saída, vale definir um estoque de segurança. Por exemplo: anunciar no marketplace só até restarem duas unidades e deixar essas últimas para a loja própria.</p>
+                    <p>A regra pode ser configurada por produto ou por canal e reduz bastante o risco de vender o que já acabou.</p>
                     <h2>Conector pronto ou integração sob medida?</h2>
-                    <p>Para muitas lojas, um conector pronto entre o ERP e os marketplaces resolve. Ele vale a pena quando o catálogo é simples e os canais são os mais comuns.</p>
+                    <p>Para muitas lojas, um conector pronto entre o ERP e os marketplaces resolve. Ele compensa quando o catálogo é simples e os canais são os mais comuns.</p>
                     <p>A integração sob medida faz mais sentido quando:</p>
                     <ul>
                         <li>o ERP é próprio ou pouco comum e não tem conector pronto;</li>
@@ -123,13 +125,13 @@
                         <li>a empresa precisa juntar estoque, pedidos e notas fiscais em um fluxo único;</li>
                         <li>os conectores prontos já foram testados e não deram conta.</li>
                     </ul>
-                    <p>Em vários casos, o melhor é combinar os dois: conector pronto para o que é padrão, e integração sob medida para as regras que só a sua operação tem.</p>
+                    <p>Muitas vezes o melhor é combinar os dois: conector pronto para o que é padrão e integração sob medida para as regras que só a sua operação tem.</p>
                     <h2>Por onde começar</h2>
                     <ol>
-                        <li><strong>Defina a fonte da verdade</strong> do seu estoque, normalmente o ERP.</li>
-                        <li><strong>Padronize os códigos (SKU)</strong> dos produtos entre todos os canais. Sem isso, nenhuma integração funciona bem.</li>
-                        <li><strong>Liste os casos especiais:</strong> kits, variações, depósitos, devoluções.</li>
-                        <li><strong>Integre o canal que mais vende primeiro</strong>, meça os cancelamentos por falta de estoque antes e depois, e então avance para os demais.</li>
+                        <li>Defina a fonte da verdade do seu estoque, normalmente o ERP.</li>
+                        <li>Padronize os códigos (SKU) dos produtos entre todos os canais. Sem isso, nenhuma integração funciona bem.</li>
+                        <li>Liste os casos especiais: kits, variações, depósitos, devoluções.</li>
+                        <li>Integre primeiro o canal que mais vende, meça os cancelamentos por falta de estoque antes e depois, e então passe para os demais.</li>
                     </ol>
                 </div>
                 <div class="post-cta">

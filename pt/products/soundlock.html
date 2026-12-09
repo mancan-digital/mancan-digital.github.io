@@ -129,8 +129,8 @@
                             <h1 class="hero-title">
                                 <span data-i18n="prod-soundlock-title">SoundLock</span>
                             </h1>
-                            <p class="text-xl sm:text-2xl font-bold brand-gradient mt-2" data-i18n="prod-soundlock-tagline">Seu áudio. Suas regras. Sempre.</p>
-                            <p class="hero-sub mt-4" data-i18n="prod-soundlock-desc">Um app de barra de menus para macOS que trava a prioridade dos dispositivos de áudio, garantindo a saída e a entrada corretas sempre.</p>
+                            <p class="text-xl sm:text-2xl font-bold brand-gradient mt-2" data-i18n="prod-soundlock-tagline">Seus dispositivos de áudio, na ordem que você escolher.</p>
+                            <p class="hero-sub mt-4" data-i18n="prod-soundlock-desc">Um app de barra de menus para macOS que trava a prioridade dos dispositivos de áudio, para que a saída e a entrada certas fiquem sempre selecionadas.</p>
 
                             <div class="mt-8 flex flex-col sm:flex-row gap-3">
                                 <a href="https://github.com/lucasmancan/SoundLock/releases/latest" class="btn-primary" data-i18n="sl-download">Baixar SoundLock</a>
@@ -160,8 +160,8 @@
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="max-w-3xl fade-in">
                         <span class="section-label"><span data-i18n="sl-overview-label">Visão geral</span></span>
-                        <p class="mt-5 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-1">O macOS reatribui o dispositivo de áudio padrão sozinho — conecte um monitor, ligue os AirPods, entre numa chamada e de repente o alto-falante ou microfone errado está ativo. O SoundLock acaba com isso.</p>
-                        <p class="mt-4 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-2">Você ordena seus dispositivos de saída e entrada uma vez. O SoundLock escuta os eventos do CoreAudio e restaura instantaneamente o dispositivo preferido disponível sempre que o macOS tenta trocar. Orientado a eventos, sem polling, ~20MB de RAM e 0% de CPU em repouso.</p>
+                        <p class="mt-5 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-1">O macOS escolhe o dispositivo de áudio padrão pelas próprias regras. Conecte um monitor, ligue os AirPods ou entre numa chamada, e o alto-falante ou microfone errado pode ficar ativo. O SoundLock troca de volta.</p>
+                        <p class="mt-4 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-2">Você ordena seus dispositivos de saída e entrada uma vez. O SoundLock escuta os eventos de dispositivo do CoreAudio e restaura o seu preferido disponível assim que o macOS troca. Ele reage a eventos em vez de fazer polling, então usa cerca de 20MB de RAM e nada de CPU em repouso.</p>
                     </div>
                 </div>
             </section>
@@ -178,13 +178,13 @@
                                 <li><span data-i18n="prod-soundlock-feat-4">Botão de trava para bloquear ou liberar a qualquer momento</span></li>
                                 <li><span data-i18n="prod-soundlock-feat-5">Inicia no login sem ocupar o Dock</span></li>
                                 <li><span data-i18n="prod-soundlock-feat-6">Orientado a eventos do CoreAudio: ~20MB de RAM, 0% de CPU em repouso</span></li>
-                                <li><span data-i18n="prod-soundlock-feat-7">Foco em privacidade: sem rede, sem permissão de microfone, apenas armazenamento local</span></li>
+                                <li><span data-i18n="prod-soundlock-feat-7">Sem acesso à rede, sem permissão de microfone; os ajustes ficam no seu Mac</span></li>
                             </ul>
                         </article>
 
                         <article class="capability-card fade-in">
                             <div class="text-sm font-extrabold uppercase tracking-[0.12em] text-[var(--brand-muted-2)]" data-i18n="sl-privacy-label">Privacidade</div>
-                            <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-privacy-desc">O SoundLock não lê nenhum byte de áudio, nunca pede permissão de microfone, não tem código de rede e guarda as preferências localmente via UserDefaults. Sem telemetria, sem analytics.</p>
+                            <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-privacy-desc">O SoundLock nunca lê dados de áudio, nunca pede permissão de microfone e não tem código de rede. As preferências ficam salvas localmente via UserDefaults, e não há telemetria nem analytics.</p>
                             <div class="text-sm font-extrabold uppercase tracking-[0.12em] text-[var(--brand-muted-2)] mt-6" data-i18n="sl-usecases-label">Casos de uso</div>
                             <div class="engagement-row">
                                 <span class="trust-pill" data-i18n="prod-soundlock-use-1">Setups de áudio profissional</span>
@@ -213,7 +213,7 @@
 
                         <article class="capability-card fade-in">
                             <h3 class="text-xl font-bold" data-i18n="sl-more-label">Grátis e pronto</h3>
-                            <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-more-desc">O SoundLock é gratuito para baixar e usar — sem conta, sem rastreamento, sem código de rede. O código-fonte completo está publicado no GitHub para você ler e compilar. É código disponível, não código aberto: você pode inspecionar e compilar, mas não redistribuir. Mantido pela mancan.digital.</p>
+                            <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-more-desc">O SoundLock é gratuito para baixar e usar, sem conta, rastreamento ou código de rede. O código-fonte completo está no GitHub, para você ler e compilar. A licença é de código disponível, não de código aberto: você pode inspecionar e compilar, mas não redistribuir. Mantido pela mancan.digital.</p>
                             <div class="mt-6 flex flex-col sm:flex-row gap-3">
                                 <a href="https://github.com/lucasmancan/SoundLock/releases/latest" target="_blank" rel="noopener" class="btn-primary" data-i18n="sl-download">Baixar SoundLock</a>
                                 <a href="https://github.com/lucasmancan/SoundLock" target="_blank" rel="noopener" class="btn-secondary" data-i18n="sl-cta-github">Ver no GitHub</a>

@@ -20,7 +20,7 @@ const PAGES = {
     'index.html': {
         title: 'mancan.digital — Consultoria em tecnologia, automação e software sob medida',
         description:
-            'Consultoria em tecnologia que automatiza operações, desenvolve sistemas sob medida e transforma IA em resultados para pequenas e médias empresas em todo o Brasil.',
+            'Consultoria em tecnologia para pequenas e médias empresas em todo o Brasil: automação de processos, IA, integração de sistemas e software sob medida.',
         changefreq: 'monthly',
         priority: '1.0',
     },
@@ -34,7 +34,7 @@ const PAGES = {
     'products/cenna.html': {
         titleKey: 'cn-meta-title',
         description:
-            'Cenna é um app leve da barra de menus do macOS para capturas de tela e gravação de tela — velocidade de captura nativa, personalização real e uso disciplinado de memória.',
+            'Cenna é um app leve da barra de menus do macOS para capturas de tela e gravação de tela, com captura nativa, comportamento configurável e baixo uso de memória.',
         changefreq: 'monthly',
         priority: '0.8',
     },
@@ -67,13 +67,13 @@ const PAGES = {
     'privacy.html': {
         title: 'Política de Privacidade — mancan.digital',
         description:
-            'Política de Privacidade da mancan.digital — como coletamos, usamos e protegemos seus dados conforme a LGPD.',
+            'Política de Privacidade da mancan.digital: como coletamos, usamos e protegemos seus dados conforme a LGPD.',
         changefreq: 'yearly',
         priority: '0.3',
     },
     'refunds.html': {
         title: 'Política de Reembolso — mancan.digital',
-        description: 'Política de Reembolso da mancan.digital — garantia de reembolso em 14 dias nos produtos.',
+        description: 'Política de Reembolso da mancan.digital, com garantia de reembolso em 14 dias nos produtos.',
         changefreq: 'yearly',
         priority: '0.3',
     },

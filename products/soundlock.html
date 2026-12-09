@@ -128,7 +128,7 @@
                             <h1 class="hero-title">
                                 <span data-i18n="prod-soundlock-title">SoundLock</span>
                             </h1>
-                            <p class="text-xl sm:text-2xl font-bold brand-gradient mt-2" data-i18n="prod-soundlock-tagline">Your audio. Your rules. Always.</p>
+                            <p class="text-xl sm:text-2xl font-bold brand-gradient mt-2" data-i18n="prod-soundlock-tagline">Your audio devices, in the order you choose.</p>
                             <p class="hero-sub mt-4" data-i18n="prod-soundlock-desc">A macOS menu bar app that locks your audio device priority so the right output and input are always selected.</p>
 
                             <div class="mt-8 flex flex-col sm:flex-row gap-3">
@@ -159,8 +159,8 @@
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="max-w-3xl fade-in">
                         <span class="section-label"><span data-i18n="sl-overview-label">Overview</span></span>
-                        <p class="mt-5 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-1">macOS constantly reassigns your default audio device on its own logic — plug in a monitor, connect AirPods, join a call, and suddenly the wrong speaker or mic is active. SoundLock ends that.</p>
-                        <p class="mt-4 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-2">You rank your output and input devices once. SoundLock listens to CoreAudio device events and instantly restores your top available device whenever macOS tries to switch. Event-driven, no polling, ~20MB RAM and 0% idle CPU.</p>
+                        <p class="mt-5 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-1">macOS picks your default audio device by its own rules. Plug in a monitor, connect AirPods or join a call, and the wrong speaker or mic can become active. SoundLock switches it back.</p>
+                        <p class="mt-4 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-2">You rank your output and input devices once. SoundLock listens to CoreAudio device events and restores your top available device as soon as macOS switches away from it. It reacts to events instead of polling, so it uses about 20MB of RAM and no CPU while idle.</p>
                     </div>
                 </div>
             </section>
@@ -177,13 +177,13 @@
                                 <li><span data-i18n="prod-soundlock-feat-4">Guard toggle to lock or unlock at any time</span></li>
                                 <li><span data-i18n="prod-soundlock-feat-5">Launch at login with zero Dock footprint</span></li>
                                 <li><span data-i18n="prod-soundlock-feat-6">CoreAudio event-driven: ~20MB RAM, 0% idle CPU</span></li>
-                                <li><span data-i18n="prod-soundlock-feat-7">Privacy-first: no network, no mic permission, local storage only</span></li>
+                                <li><span data-i18n="prod-soundlock-feat-7">No network access, no mic permission; settings stay on your Mac</span></li>
                             </ul>
                         </article>
 
                         <article class="capability-card fade-in">
                             <div class="text-sm font-extrabold uppercase tracking-[0.12em] text-[var(--brand-muted-2)]" data-i18n="sl-privacy-label">Privacy</div>
-                            <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-privacy-desc">SoundLock reads zero audio bytes, never requests microphone permission, ships no network code, and stores preferences locally via UserDefaults. No telemetry, no analytics.</p>
+                            <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-privacy-desc">SoundLock never reads audio data, never asks for microphone permission and has no network code. Preferences are stored locally in UserDefaults, and there is no telemetry or analytics.</p>
                             <div class="text-sm font-extrabold uppercase tracking-[0.12em] text-[var(--brand-muted-2)] mt-6" data-i18n="sl-usecases-label">Use cases</div>
                             <div class="engagement-row">
                                 <span class="trust-pill" data-i18n="prod-soundlock-use-1">Pro audio setups</span>
@@ -212,7 +212,7 @@
 
                         <article class="capability-card fade-in">
                             <h3 class="text-xl font-bold" data-i18n="sl-more-label">Free &amp; ready</h3>
-                            <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-more-desc">SoundLock is free to download and use — no account, no tracking, no network code. The full source is published on GitHub for you to read and build. It's source-available, not open source: you may inspect and build it, but not redistribute it. Maintained by mancan.digital.</p>
+                            <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-more-desc">SoundLock is free to download and use, with no account, tracking or network code. The full source is on GitHub, so you can read it and build it yourself. The license is source-available, not open source: you may inspect and build the code, but not redistribute it. Maintained by mancan.digital.</p>
                             <div class="mt-6 flex flex-col sm:flex-row gap-3">
                                 <a href="https://github.com/lucasmancan/SoundLock/releases/latest" target="_blank" rel="noopener" class="btn-primary" data-i18n="sl-download">Download SoundLock</a>
                                 <a href="https://github.com/lucasmancan/SoundLock" target="_blank" rel="noopener" class="btn-secondary" data-i18n="sl-cta-github">View on GitHub</a>
