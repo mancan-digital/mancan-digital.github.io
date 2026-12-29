@@ -942,8 +942,16 @@
             background: var(--brand-panel);
         }
         .cs-cosmonaut { width: min(78%, 420px); height: auto; }
+        .el-name { display: flex; align-items: center; gap: 1rem; font-size: 2.6rem; font-weight: 700; line-height: 1; }
+        .el-name img { width: 1.25em; height: 1.25em; }
+        .el-name-lg { font-size: clamp(2.8rem, 6vw, 4.2rem); }
+        .el-lara { width: min(100%, 560px); height: auto; }
+        .el-shots { display: grid; gap: 1.5rem; }
+        .el-phone .cs-shot { max-width: 320px; }
         @media (min-width: 1024px) {
             .cs-feature { grid-template-columns: 5fr 7fr; }
+            .el-shots { grid-template-columns: 7fr 3fr; }
+            .el-shots .el-phone { grid-area: 1 / 2 / span 2; }
         }
 
         .post-card {
