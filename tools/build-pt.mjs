@@ -24,6 +24,13 @@ const PAGES = {
         changefreq: 'monthly',
         priority: '1.0',
     },
+    'products/casonauta.html': {
+        titleKey: 'cs-meta-title',
+        description:
+            'O Casonauta reúne conversas de WhatsApp, Telegram, site e e-mail em um só caso, com responsável e prazo, até a solução.',
+        changefreq: 'monthly',
+        priority: '0.9',
+    },
     'products/soundlock.html': {
         titleKey: 'sl-meta-title',
         description:
@@ -83,6 +90,8 @@ const PAGES = {
 const ATTR_PT = {
     'Open menu': 'Abrir menu',
     'Automation pipeline diagram': 'Diagrama de pipeline de automação',
+    'Casonauta conversation screen': 'Tela de conversas do Casonauta',
+    'Casonauta overview screen for coordinators': 'Tela de visão geral do Casonauta para quem coordena',
     'Cenna app icon': 'Ícone do app Cenna',
     'Cenna settings and capture workflow': 'Configurações e fluxo de captura do Cenna',
     'SoundLock app icon': 'Ícone do app SoundLock',
