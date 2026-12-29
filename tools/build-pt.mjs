@@ -31,6 +31,13 @@ const PAGES = {
         changefreq: 'monthly',
         priority: '0.9',
     },
+    'products/eilara.html': {
+        titleKey: 'el-meta-title',
+        description:
+            'O Ei, Lara! é um aplicativo para casais, famílias e quem mora junto dividir as contas da casa de forma justa. Em teste fechado, com calculadora aberta.',
+        changefreq: 'monthly',
+        priority: '0.8',
+    },
     'products/soundlock.html': {
         titleKey: 'sl-meta-title',
         description:
@@ -92,6 +99,10 @@ const ATTR_PT = {
     'Automation pipeline diagram': 'Diagrama de pipeline de automação',
     'Casonauta conversation screen': 'Tela de conversas do Casonauta',
     'Casonauta overview screen for coordinators': 'Tela de visão geral do Casonauta para quem coordena',
+    'Ei, Lara! month screen': 'Tela do mês no Ei, Lara!',
+    'Ei, Lara! month screen on a phone': 'Tela do mês no Ei, Lara! no celular',
+    'Ei, Lara! spending screen': 'Tela de gastos do Ei, Lara!',
+    'Lara, the cat, lying on her cushion': 'Lara, a gata, deitada na almofada',
     'Cenna app icon': 'Ícone do app Cenna',
     'Cenna settings and capture workflow': 'Configurações e fluxo de captura do Cenna',
     'SoundLock app icon': 'Ícone do app SoundLock',
