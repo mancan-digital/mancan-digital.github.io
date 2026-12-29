@@ -930,6 +930,22 @@
         .prod-body h3 { font-size: 1.6rem; font-weight: 700; margin: 0; }
         .prod-body p { margin: 0.2rem 0 0; font-family: var(--display); color: var(--accent-soft); }
 
+        .cs-feature { display: grid; gap: 2.5rem; align-items: center; }
+        .cs-logo { width: min(100%, 280px); height: auto; }
+        .cs-logo-lg { width: min(100%, 390px); }
+        .cs-shot {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 1.1rem;
+            border: 1px solid var(--brand-border);
+            background: var(--brand-panel);
+        }
+        .cs-cosmonaut { width: min(78%, 420px); height: auto; }
+        @media (min-width: 1024px) {
+            .cs-feature { grid-template-columns: 5fr 7fr; }
+        }
+
         .post-card {
             display: flex;
             flex-direction: column;
