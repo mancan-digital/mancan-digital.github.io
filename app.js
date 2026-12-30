@@ -7,10 +7,8 @@
                 'nav-process': 'Process',
                 'nav-why': 'Why Us',
                 'nav-contact': 'Contact',
-                'products-tag': 'Products',
-                'products-title': 'Products we build and ship ourselves.',
+                'products-title': 'Our own products',
                 'products-desc': 'Tools born from our own work, refined into products you can use today.',
-                'prod-casonauta-tag': 'Featured product',
                 'prod-casonauta-tagline': 'Every case at the center.',
                 'prod-casonauta-desc': 'Customers, team and providers talk over WhatsApp, Telegram, website and e-mail. Casonauta brings it all into one case, with an owner and a deadline, until it is solved.',
                 'prod-casonauta-details': 'View details',
@@ -53,6 +51,7 @@
                 'prod-eilara-desc': 'An app for couples, families and shared homes to split the household bills. Everyone adds what they paid, and at the end of the month the app shows who sends how much to whom.',
                 'prod-eilara-details': 'View details',
                 'prod-eilara-site': 'Try the calculator',
+                'pr-free': 'Free',
                 'el-meta-title': 'Ei, Lara! — Household bills, split fairly',
                 'el-hero-eyebrow': 'Product · Household bills',
                 'el-hero-note': 'In a closed test: new accounts are by invitation. The calculator is open to everyone, no sign-up.',
@@ -77,16 +76,41 @@
                 'el-feat-3-desc': 'What you mark as yours when importing stays yours. The home does not see it, nor your income.',
                 'el-close-title': 'How would your home split it?',
                 'el-close-desc': 'Type both incomes and see how the bills could be split. The incomes stay on your device.',
-                'prod-soundlock-kicker': 'macOS · Menu bar app',
+                'b-ask': 'What does your team still do by hand?',
+                'b-docs': 'Chasing client documents',
+                'b-visits': 'Confirming appointments',
+                'b-stock': 'Updating stock in every store',
+                'b-docs-i1': 'Statements',
+                'b-docs-i2': 'Invoices',
+                'b-docs-i3': 'Receipts',
+                'b-docs-o1': 'Files in each client’s folder',
+                'b-docs-o2': 'Reminder for missing files',
+                'b-docs-o3': 'List of what is pending',
+                'b-docs-now': 'Today someone asks by message, renames each file and saves it. With automation, the team only looks at what is missing.',
+                'b-visits-i1': 'Online booking',
+                'b-visits-i2': 'Clinic calendar',
+                'b-visits-i3': 'Patient’s reply',
+                'b-visits-o1': 'Reminder before the visit',
+                'b-visits-o2': 'Calendar updated by the reply',
+                'b-visits-o3': 'Free slot goes to the waiting list',
+                'b-visits-now': 'Today the front desk confirms one by one. With automation, it only handles the exceptions.',
+                'b-stock-i1': 'Online store',
+                'b-stock-i2': 'Marketplaces',
+                'b-stock-i3': 'Physical store',
+                'b-stock-o1': 'One official stock count',
+                'b-stock-o2': 'Every channel updated',
+                'b-stock-o3': 'Alert when an update fails',
+                'b-stock-now': 'Today each store is adjusted by hand and the numbers stop matching. With automation, one sale updates every store.',
+                'b-read': 'Read how it works (in Portuguese)',
                 'prod-soundlock-title': 'SoundLock',
                 'prod-soundlock-tagline': 'Your audio devices, in the order you choose.',
                 'prod-soundlock-desc': 'A macOS menu bar app that locks your audio device priority so the right output and input are always selected.',
                 'prod-soundlock-feat-1': 'Ranked priority lists with drag-to-reorder',
-                'prod-soundlock-feat-2': 'Offline persistence across restarts',
+                'prod-soundlock-feat-2': 'Keeps your order after a restart, offline',
                 'prod-soundlock-feat-3': 'Volume and mute control from the menu bar',
-                'prod-soundlock-feat-4': 'Guard toggle to lock or unlock at any time',
-                'prod-soundlock-feat-5': 'Launch at login with zero Dock footprint',
-                'prod-soundlock-feat-6': 'CoreAudio event-driven: ~20MB RAM, 0% idle CPU',
+                'prod-soundlock-feat-4': 'Lock or unlock at any time',
+                'prod-soundlock-feat-5': 'Starts at login, with no Dock icon',
+                'prod-soundlock-feat-6': 'About 20MB of RAM and no CPU while idle',
                 'prod-soundlock-feat-7': 'No network access, no mic permission; settings stay on your Mac',
                 'prod-soundlock-use-1': 'Pro audio setups',
                 'prod-soundlock-use-2': 'Multi-device Bluetooth',
@@ -113,12 +137,11 @@
                 'sl-install-1-desc': 'Download SoundLock.app.zip, unzip it, and drag SoundLock.app into your Applications folder.',
                 'sl-install-2-title': '2. First launch (Gatekeeper)',
                 'sl-install-2-desc': 'The app is unsigned. On macOS 14 and earlier, right-click it and choose Open twice; on macOS 15 Sequoia, open System Settings → Privacy & Security → Open Anyway. Or clear the quarantine flag from Terminal:',
-                'sl-more-label': 'Free & ready',
+                'sl-more-label': 'License',
                 'sl-more-desc': 'SoundLock is free to download and use, with no account, tracking or network code. The full source is on GitHub, so you can read it and build it yourself. The license is source-available, not open source: you may inspect and build the code, but not redistribute it. Maintained by mancan.digital.',
                 'sl-cta-github': 'View on GitHub',
                 'sl-cta-coffee': 'Buy me a coffee',
                 'sl-meta-title': 'SoundLock — Lock your macOS audio device priority',
-                'prod-cenna-kicker': 'macOS · Capture & recording',
                 'prod-cenna-title': 'Cenna',
                 'prod-cenna-tagline': 'Native macOS capture, with the settings Apple leaves out.',
                 'prod-cenna-desc': 'A lightweight macOS menu bar app for screenshots and screen recording. It uses native capture, lets you configure how capture and recording behave, and keeps memory use low.',
@@ -127,12 +150,12 @@
                 'prod-cenna-feat-3': 'Post-capture choice: editor, quick preview, copy, or save',
                 'prod-cenna-feat-4': 'MP4 recording with system audio, mic, and webcam overlay',
                 'prod-cenna-feat-5': 'Timeline editor: split, trim, and speed up segments',
-                'prod-cenna-feat-6': 'Direct paths stay flat at ~15MB RAM, editor ~38MB',
+                'prod-cenna-feat-6': 'About 15MB of RAM for direct capture, 38MB in the editor',
                 'prod-cenna-feat-7': 'Global shortcuts, login item, configurable save folder',
                 'prod-cenna-use-1': 'Demos & product tours',
                 'prod-cenna-use-2': 'Support & bug reports',
-                'prod-cenna-use-3': 'Docs & async updates',
-                'prod-cenna-fit': 'Best for: teams who want a native macOS feel from a capture tool that stays light',
+                'prod-cenna-use-3': 'Docs and async updates',
+                'prod-cenna-fit': 'Best for: teams who want a light capture tool that feels native on macOS',
                 'prod-cenna-details': 'View details',
                 'prod-cenna-cta': 'Download',
                 'prod-cenna-cta-github': 'View on GitHub',
@@ -156,20 +179,20 @@
                 'cn-memory-desc': 'Direct capture stays flat at about 15MB through a whole burst of screenshots, and the editor settles at about 38MB however many shots go through it. Many open-source capture tools use hundreds of MB and can go past 1GB.',
                 'cn-usecases-label': 'Use cases',
                 'cn-recording-label': 'Recording',
-                'cn-rec-1-title': "Beyond Apple's defaults",
+                'cn-rec-1-title': 'Screen, sound and camera together',
                 'cn-rec-1-desc': 'Record full-screen MP4 with system audio, microphone and a webcam overlay in several sizes and shapes, so you appear on top of the video instead of recording screen and camera separately.',
-                'cn-rec-2-title': 'Quality you control',
+                'cn-rec-2-title': 'Choose the quality',
                 'cn-rec-2-desc': 'Pick 30 or 60 fps and 720p, 1080p, 1440p or native resolution. Lower settings use much less memory.',
                 'cn-rec-3-title': 'Edit before you save',
-                'cn-rec-3-desc': 'Split the timeline at the playhead, trim by deleting segments (you can restore them), and speed up slow parts with 1x to 2x presets, per segment or for the whole video. The preview matches the export, so what you see is what gets saved.',
+                'cn-rec-3-desc': 'Split the timeline at the playhead, trim by deleting segments (you can restore them), and speed up slow parts with 1x to 2x presets, per segment or for the whole video. The preview matches the export.',
                 'cn-meta-title': 'Cenna — Lightweight macOS screenshots & screen recording',
                 'hero-eyebrow': 'Technology consulting',
                 'hero-title-1': 'Automate operations,',
                 'hero-title-2': 'connect systems, and drive results.',
-                'hero-desc': 'Automation, AI and custom software for small and mid-size teams, built on your processes and with your data under your control.',
+                'hero-desc': 'We work with small and mid-size companies on automation, AI and software. We start from the processes you already have, and your data stays under your control.',
                 'hero-pain': 'Manual workflows, disconnected tools, slow delivery.',
                 'hero-cta-primary': 'Request a discovery call',
-                'hero-cta-secondary': 'Explore capabilities',
+                'hero-cta-secondary': 'See our products',
                 'hero-chip-1': 'Advisory + execution',
                 'hero-chip-2': 'Bilingual delivery EN/PT',
                 'hero-chip-3': 'Bilingual delivery EN/PT',
@@ -183,8 +206,7 @@
                 'trust-2': 'Brazil-based, global delivery',
                 'trust-3': 'AI + automation + custom software',
                 'trust-4': 'Designed for operational efficiency',
-                'about-tag': 'About',
-                'about-title': 'One partner from strategy to systems running in production.',
+                'about-title': 'From the first diagnosis to a running system',
                 'about-desc-1': 'We combine strategic advisory and hands-on delivery to diagnose friction, design the right solution, and implement it.',
                 'about-desc-2': 'We design and deliver systems that improve throughput, visibility, and decision-making.',
                 'about-chip-1': 'Partnered delivery from strategy to implementation',
@@ -194,12 +216,11 @@
                 'about-stat-1-value': 'Operational efficiency',
                 'about-stat-2-label': 'Delivery model',
                 'about-stat-2-value': 'Advisory + build',
-                'capabilities-tag': 'Capabilities',
-                'capabilities-title': 'Four areas we work in.',
+                'capabilities-title': 'What we do',
                 'capabilities-desc': 'Three capability areas: strategy, automation, and custom software delivery.',
                 'cap-1-kicker': 'Cluster 01',
                 'cap-1-title': 'Consulting & strategy',
-                'cap-1-desc': 'Define the right systems, priorities, and execution path.',
+                'cap-1-desc': 'We look at the systems you have and help you decide what to change first.',
                 'cap-1-item-1': 'Digital transformation planning',
                 'cap-1-item-2': 'Systems assessment',
                 'cap-1-item-3': 'Solution architecture',
@@ -207,23 +228,23 @@
                 'cap-1-fit': 'Best for: teams aligning operations and technology',
                 'cap-2-kicker': 'Cluster 02',
                 'cap-2-title': 'Automation & AI',
-                'cap-2-desc': 'Reduce operational drag with practical automation and AI.',
+                'cap-2-desc': 'We automate repetitive tasks and use AI where it helps.',
                 'cap-2-item-1': 'RPA and workflow automation',
                 'cap-2-item-2': 'AI integration',
                 'cap-2-item-3': 'Process optimization',
                 'cap-2-item-4': 'Decision support systems',
                 'cap-2-fit': 'Best for: teams reducing manual work and operational latency',
                 'cap-3-kicker': 'Cluster 03',
-                'cap-3-title': 'Software delivery',
-                'cap-3-desc': 'Build custom systems that fit real workflows.',
-                'cap-3-item-1': 'Full-stack web applications',
+                'cap-3-title': 'Custom software',
+                'cap-3-desc': 'We build systems around the way your team works.',
+                'cap-3-item-1': 'Web applications',
                 'cap-3-item-2': 'Desktop and internal tools',
-                'cap-3-item-3': 'Cloud-native platforms',
+                'cap-3-item-3': 'Cloud platforms',
                 'cap-3-item-4': 'Systems integrations',
                 'cap-3-fit': 'Best for: teams needing custom software and connected systems',
                 'cap-4-kicker': 'Cluster 04',
                 'cap-4-title': 'Compliance & risk',
-                'cap-4-desc': 'Turn regulatory requirements into controls, evidence and automated monitoring.',
+                'cap-4-desc': 'We turn regulatory requirements into controls, evidence and automated monitoring.',
                 'cap-4-item-1': 'LGPD / GDPR data privacy programs',
                 'cap-4-item-2': 'Insurance regulation: SUSEP, AML/KYC, DORA',
                 'cap-4-item-3': 'Compliance automation and audit trails',
@@ -233,30 +254,23 @@
                 'engagement-1': 'Advisory',
                 'engagement-2': 'Project delivery',
                 'engagement-3': 'Ongoing partnership',
-                'outcomes-tag': 'Outcomes',
-                'outcomes-title': 'What changes after a project.',
                 'outcomes-desc': 'The goal is simple: faster operations, better decisions, and a foundation that scales.',
                 'outcome-1-kicker': 'Outcome 01',
-                'outcome-1-title': 'Faster operations',
                 'outcome-1-desc': 'Reduce handoffs, repeated manual tasks, and avoidable delays across core workflows.',
                 'outcome-2-kicker': 'Outcome 02',
-                'outcome-2-title': 'Better decisions',
                 'outcome-2-desc': 'Improve visibility, system coherence, and confidence in day-to-day operational choices.',
                 'outcome-3-kicker': 'Outcome 03',
-                'outcome-3-title': 'Scalable foundations',
                 'outcome-3-desc': 'Build systems that can support growth instead of becoming the next bottleneck.',
-                'process-tag': 'How we work',
-                'process-title': 'From diagnosis to working systems.',
                 'process-desc': 'A clear path from diagnosis to working systems.',
                 'process-1-kicker': 'Assess',
                 'process-1-title': 'Assess',
-                'process-1-desc': 'Map workflows and bottlenecks.',
+                'process-1-desc': 'We map how the work is done and where it gets stuck.',
                 'process-2-kicker': 'Design',
                 'process-2-title': 'Design',
-                'process-2-desc': 'Choose architecture and scope.',
+                'process-2-desc': 'We choose the architecture and agree on the scope.',
                 'process-3-kicker': 'Implement',
                 'process-3-title': 'Implement',
-                'process-3-desc': 'Ship it and keep it running.',
+                'process-3-desc': 'We put it live and keep it running.',
                 'why-tag': 'Why Clients Choose Us',
                 'why-title': 'A consultancy model designed for buyers who need working outcomes, not presentation decks.',
                 'why-desc': 'Business context, technical depth, and execution in one engagement.',
@@ -268,9 +282,8 @@
                 'why-3-desc': 'We stay focused on continuity, maintainability, and improvement after the initial launch.',
                 'why-4-title': 'Global-ready execution',
                 'why-4-desc': 'Brazil-based delivery with bilingual communication and execution quality built for international clients.',
-                'contact-tag': 'Start a conversation',
-                'contact-title': 'Bring the problem and the target timeline.',
-                'contact-desc': 'We can scope advisory, delivery, or a hybrid engagement based on your current stage.',
+                'contact-title': 'Tell us the problem and your deadline',
+                'contact-desc': 'We can advise you, build the system, or do both.',
                 'contact-note': 'Tell us your challenge, stack, and target timeline.',
                 'contact-response': 'Typical first reply within 1 business day.',
                 'contact-card-label': 'Primary contact',
@@ -280,29 +293,29 @@
                 'footer-email': 'info@mancan.digital',
                 'footer-top': 'Back to top',
                 'nav-book': 'Request a call',
-                'bk-tag': "Free discovery call · 30 min",
+                'bk-tag': 'Free 30-minute call',
                 'bk-title': 'Less manual work, with automation and software built around how your company runs.',
-                'bk-intro': 'In 30 minutes we look at one process in your company and show where automation, AI or a custom system could save time. There is no commitment, and it is not a sales pitch.',
+                'bk-intro': 'In 30 minutes we look at one process in your company and show where automation, AI or a custom system could save time. You don’t have to hire us afterwards.',
                 'bk-cta': "Request a 30-min call",
                 'bk-note': 'Online via Google Meet, or in person in Alphaville / Santana de Parnaíba / Barueri. Monday to Friday, 2pm to 8pm (Brasília time).',
                 'bk-help-tag': "How we help",
-                'bk-help-1-title': "Clear priorities",
-                'bk-help-1-desc': 'We map how work actually flows today and decide with you what is worth automating first, and what is better left alone.',
-                'bk-help-2-title': "Hours back every week",
-                'bk-help-2-desc': "Workflow automation, robots (RPA) and AI take over repetitive copy-paste, document handling and follow-ups.",
-                'bk-help-3-title': "Systems that talk to each other",
+                'bk-help-1-title': 'What to automate first',
+                'bk-help-1-desc': 'We map how the work is done today and decide with you where to start and what to leave as it is.',
+                'bk-help-2-title': 'Less copy and paste',
+                'bk-help-2-desc': 'Automated workflows, robots (RPA) and AI take over repetitive copying, document handling and follow-ups.',
+                'bk-help-3-title': 'Connected systems',
                 'bk-help-3-desc': 'Custom software and integrations between your ERP, store, spreadsheets and WhatsApp, with your data under your control.',
                 'bk-steps-tag': "How the call works",
                 'bk-step-1-title': "You walk us through a process",
                 'bk-step-1-desc': "How it works today, who does what, which tools are involved and where time is lost.",
-                'bk-step-2-title': 'We suggest one or two practical ideas',
-                'bk-step-2-desc': 'Concrete automations or integrations that fit your size and budget. You can use them even if you never hire us.',
-                'bk-step-3-title': "If it makes sense, we scope a diagnosis",
-                'bk-step-3-desc': 'A short, fixed-scope assessment with a prioritized roadmap and estimates.',
+                'bk-step-2-title': 'We suggest one or two ideas',
+                'bk-step-2-desc': 'Automations or integrations that fit your size and budget. You can use them even if you never hire us.',
+                'bk-step-3-title': 'If it makes sense, we propose an assessment',
+                'bk-step-3-desc': 'It is short and has a fixed scope. You get a list of priorities and estimates.',
                 'bk-who-tag': "Who it's for",
-                'bk-who-title': "Small and mid-size teams running on spreadsheets, WhatsApp and systems that don't talk.",
+                'bk-who-title': 'Small and mid-size companies that run on spreadsheets, WhatsApp and separate systems',
                 'bk-who-1-title': "Accounting offices",
-                'bk-who-1-desc': "Automatic collection of client documents (e-mail/WhatsApp → folders by client and month); robots for repetitive portal tasks.",
+                'bk-who-1-desc': 'Client documents collected from e-mail and WhatsApp into folders by client and month, and robots for repetitive portal tasks.',
                 'bk-who-2-title': "Law firms",
                 'bk-who-2-desc': "Automatic monitoring of case updates with deadline alerts; contracts generated from templates.",
                 'bk-who-3-title': "Clinics &amp; health",
@@ -310,31 +323,19 @@
                 'bk-who-4-title': "Retail &amp; e-commerce",
                 'bk-who-4-desc': "Stock in sync across store, marketplaces and ERP; automated orders and invoices.",
                 'bk-who-5-title': "Industry",
-                'bk-who-5-desc': "Production data out of spreadsheets and into a live dashboard; integrations with your ERP.",
+                'bk-who-5-desc': 'Production data moved from spreadsheets to a live dashboard, and integrations with your ERP.',
                 'bk-who-6-title': "Logistics &amp; transport",
                 'bk-who-6-desc': "Tracking portal with automatic notifications; automated freight quotes; digital proof of delivery.",
                 'bk-book-tag': "Get in touch",
                 'bk-book-title': "Tell us about your process.",
                 'bk-book-desc': "Email info@mancan.digital with a line about your company and the process you want to improve. We reply to agree on a time.",
-                'hero-badge': 'Technology consulting',
-                'hero-line-1': 'Automate operations.',
-                'hero-line-2': 'Connect systems.',
-                'hero-line-3': 'Ship custom software.',
-                'hero-stat-1': 'since 2019',
-                'hero-stat-2': 'global delivery',
-                'hero-stat-3': 'bilingual EN/PT',
-                'hero-live': '● live',
-                'node-data': 'data',
-                'node-bots': 'bots',
-                'node-models': 'models',
-                'node-connect': 'connect',
-                'hero-metric-1': 'throughput ↑ 3.2×',
-                'hero-metric-2': 'manual steps ↓ 78%',
-                'footer-copy': '© 2026 mancan.digital · brazil-based, available worldwide.',
+                'hero-line-1': 'We automate manual work,',
+                'hero-line-2': 'connect your systems',
+                'hero-line-3': 'and build custom software.',
+                'footer-copy': '© 2026 mancan.digital. Based in Brazil, available worldwide.',
                 'nav-pricing': 'Pricing',
                 'nav-blog': 'Blog',
-                'home-blog-tag': 'From the blog',
-                'home-blog-title': 'Practical automation ideas you can use.',
+                'home-blog-title': 'Articles on automation for small and mid-size companies',
                 'home-blog-desc': 'Short, practical articles for small and mid-size companies (in Portuguese).',
                 'home-blog-all': 'See all posts',
                 'foot-pricing': 'Pricing',
@@ -342,30 +343,14 @@
                 'foot-privacy': 'Privacy',
                 'foot-refunds': 'Refunds',
                 'foot-compliance': 'Compliance',
-                'v-sl-locked': 'locked · auto-switch on',
                 'v-sl-speakers': '3  MacBook speakers',
                 'v-sl-output': 'Output priority',
-                'v-ba-copy': 'copy &amp; paste',
-                'v-ba-after': 'After: one automated flow',
-                'v-ba-before': 'Before: manual handoffs',
-                'v-cp-audit': 'Audit trail',
-                'v-flow-meta': 'example flow · runs 24/7',
-                'v-flow-4': 'Client notified',
-                'v-flow-3': 'ERP updated',
-                'v-flow-2': 'AI reads it',
-                'v-flow-1': 'New order e-mail',
-                'v-hub-sheet': 'Spreadsheets',
-                'v-hub-gov': 'Gov portals',
-                'v-hub-cloud': 'Cloud',
-                'v-hub-ai': 'AI',
-                'v-hub-shop': 'E-commerce',
-                'v-hub-desc': 'We connect the tools you already use, so data moves on its own.',
                 'cp-tag': 'Digital compliance',
                 'cp-title': 'Compliance controls built into your systems.',
-                'cp-intro': 'We help insurers and companies of every size turn regulatory requirements into controls, evidence and automated monitoring, so an audit no longer means a last-minute scramble.',
+                'cp-intro': 'We help insurers and companies of every size turn regulatory requirements into controls, evidence and automated monitoring, so you don’t prepare for the audit at the last minute.',
                 'cp-note': 'Online across Brazil and abroad, or in person in Alphaville / Santana de Parnaíba / Barueri.',
                 'cp-what-tag': 'What we do',
-                'cp-what-title': 'From regulation to working controls.',
+                'cp-what-title': 'Four areas of compliance work',
                 'cp-what-1-title': 'Data privacy (LGPD / GDPR)',
                 'cp-what-1-item-1': 'Data mapping and records of processing',
                 'cp-what-1-item-2': 'Privacy impact assessments (DPIA / RIPD)',
@@ -383,11 +368,11 @@
                 'cp-what-4-item-2': 'Automatic evidence collection and audit trails',
                 'cp-what-4-item-3': 'Regulatory reporting dashboards',
                 'cp-who-tag': "Who it's for",
-                'cp-who-title': 'Right-sized compliance, from a 20-person company to a regulated insurer.',
+                'cp-who-title': 'From 20-person companies to regulated insurers',
                 'cp-who-1-title': 'Insurers, brokers &amp; insurtechs',
                 'cp-who-1-desc': 'Regulatory programs for SUSEP-supervised companies and EU insurers under DORA, with controls, evidence and reporting built into your systems.',
                 'cp-who-2-title': 'Small &amp; mid-size companies',
-                'cp-who-2-desc': 'A practical LGPD and security program with clear policies, a data map and simple routines you can keep up. It also prepares you for due diligence from clients and partners.',
+                'cp-who-2-desc': 'An LGPD and security program with clear policies, a data map and routines you can keep up. It also prepares you for due diligence from clients and partners.',
                 'cp-who-3-title': 'Large companies',
                 'cp-who-3-desc': 'Extra capacity for compliance and IT teams: gap assessments, control automation, GRC tool integrations and audit preparation.',
                 'cp-steps-tag': 'How we work',
@@ -399,8 +384,8 @@
                 'cp-step-3-desc': 'Continuous monitoring, audit-ready evidence and periodic reviews as rules change.',
                 'cp-legal-note': 'We are a technology and process consultancy. Where a legal opinion is required, we work alongside your legal counsel.',
                 'cp-cta-tag': 'Get started',
-                'cp-cta-title': 'Start with a 30-minute call.',
-                'cp-cta-desc': 'Tell us which regulations and audits are on your plate. We will show where to start and what can be automated.',
+                'cp-cta-title': 'Start with a 30-minute call',
+                'cp-cta-desc': 'Tell us which regulations and audits you are dealing with. We will show where to start and what can be automated.',
                 'legal-tag': 'Legal',
                 'pr-tag': 'Pricing',
                 'pr-title': 'Product and consulting prices.',
@@ -410,14 +395,14 @@
                 'pr-cenna-price': 'Pricing coming soon',
                 'pr-cenna-desc': 'Lightweight macOS menu bar app for screenshots and screen recording. One-time purchase, lifetime use of the purchased major version.',
                 'pr-soundlock-tag': 'macOS · Audio',
-                'pr-soundlock-desc': 'Free to download and use. macOS 13+.',
+                'pr-soundlock-desc': 'For macOS 13 and later.',
                 'pr-onetime': 'one-time',
                 'pr-view': 'View details',
                 'pr-consult-h': 'Consulting',
-                'pr-consult-tag': 'Advisory · Delivery · Hybrid',
+                'pr-consult-tag': 'Advice, development or both',
                 'pr-consult-title': 'Custom engagements',
                 'pr-consult-sub': 'Scoped per project',
-                'pr-consult-desc': 'Consulting is priced by scope and timeline, as a fixed-scope project, a retainer or a mix of both. Send us the problem and the timeline and we will quote.',
+                'pr-consult-desc': 'We price by scope and timeline, as a fixed-scope project, a retainer or a mix of both. Send us the problem and your deadline and we will send a quote.',
                 'pr-quote': 'Request a quote',
                 'tos-title': 'Terms of Service',
                 'legal-updated': 'Last updated: 8 July 2026',
@@ -504,10 +489,8 @@
                 'nav-process': 'Processo',
                 'nav-why': 'Diferenciais',
                 'nav-contact': 'Contato',
-                'products-tag': 'Produtos',
-                'products-title': 'Produtos que criamos e lançamos por conta própria.',
+                'products-title': 'Nossos produtos',
                 'products-desc': 'Ferramentas nascidas do nosso próprio trabalho, refinadas em produtos que você pode usar hoje.',
-                'prod-casonauta-tag': 'Produto em destaque',
                 'prod-casonauta-tagline': 'Todo caso no centro.',
                 'prod-casonauta-desc': 'Clientes, equipe e prestadores falam por WhatsApp, Telegram, site e e-mail. O Casonauta reúne tudo em um só caso, com responsável e prazo, até a solução.',
                 'prod-casonauta-details': 'Ver detalhes',
@@ -550,6 +533,7 @@
                 'prod-eilara-desc': 'Um aplicativo para casais, famílias e quem mora junto dividir as contas da casa. Cada pessoa lança o que pagou e, no fim do mês, o aplicativo mostra quem envia quanto para quem.',
                 'prod-eilara-details': 'Ver detalhes',
                 'prod-eilara-site': 'Fazer a conta',
+                'pr-free': 'Grátis',
                 'el-meta-title': 'Ei, Lara! — As contas da casa na medida de cada um',
                 'el-hero-eyebrow': 'Produto · Contas da casa',
                 'el-hero-note': 'Em teste fechado: novas contas são por convite. A calculadora é aberta a todos, sem cadastro.',
@@ -574,16 +558,41 @@
                 'el-feat-3-desc': 'O que você marca como seu na importação continua seu. A casa não vê, nem a sua renda.',
                 'el-close-title': 'Como ficaria a divisão na sua casa?',
                 'el-close-desc': 'Coloquem a renda de cada um e vejam como as contas podem ser divididas. A renda fica só no seu aparelho.',
-                'prod-soundlock-kicker': 'macOS · App da barra de menus',
+                'b-ask': 'O que a sua equipe ainda faz à mão?',
+                'b-docs': 'Cobrar documentos',
+                'b-visits': 'Confirmar consultas',
+                'b-stock': 'Atualizar estoque nas lojas',
+                'b-docs-i1': 'Extratos',
+                'b-docs-i2': 'Notas fiscais',
+                'b-docs-i3': 'Comprovantes',
+                'b-docs-o1': 'Arquivos na pasta do cliente',
+                'b-docs-o2': 'Lembrete do que falta enviar',
+                'b-docs-o3': 'Lista de pendências',
+                'b-docs-now': 'Hoje alguém pede por mensagem, renomeia cada arquivo e salva. Com a automação, a equipe só olha o que falta.',
+                'b-visits-i1': 'Agendamento online',
+                'b-visits-i2': 'Agenda da clínica',
+                'b-visits-i3': 'Resposta do paciente',
+                'b-visits-o1': 'Lembrete antes da consulta',
+                'b-visits-o2': 'Agenda atualizada pela resposta',
+                'b-visits-o3': 'Vaga livre vai para a lista de espera',
+                'b-visits-now': 'Hoje a recepção confirma um por um. Com a automação, ela cuida só das exceções.',
+                'b-stock-i1': 'Loja virtual',
+                'b-stock-i2': 'Marketplaces',
+                'b-stock-i3': 'Loja física',
+                'b-stock-o1': 'Um só estoque oficial',
+                'b-stock-o2': 'Todos os canais atualizados',
+                'b-stock-o3': 'Aviso se uma atualização falhar',
+                'b-stock-now': 'Hoje cada loja é ajustada à mão e os números deixam de bater. Com a automação, uma venda atualiza todas as lojas.',
+                'b-read': 'Veja como funciona',
                 'prod-soundlock-title': 'SoundLock',
                 'prod-soundlock-tagline': 'Seus dispositivos de áudio, na ordem que você escolher.',
                 'prod-soundlock-desc': 'Um app de barra de menus para macOS que trava a prioridade dos dispositivos de áudio, para que a saída e a entrada certas fiquem sempre selecionadas.',
                 'prod-soundlock-feat-1': 'Listas de prioridade ordenáveis por arrastar e soltar',
-                'prod-soundlock-feat-2': 'Persistência offline entre reinicializações',
+                'prod-soundlock-feat-2': 'Mantém a ordem depois de reiniciar, sem internet',
                 'prod-soundlock-feat-3': 'Controle de volume e mudo pela barra de menus',
-                'prod-soundlock-feat-4': 'Botão de trava para bloquear ou liberar a qualquer momento',
-                'prod-soundlock-feat-5': 'Inicia no login sem ocupar o Dock',
-                'prod-soundlock-feat-6': 'Orientado a eventos do CoreAudio: ~20MB de RAM, 0% de CPU em repouso',
+                'prod-soundlock-feat-4': 'Trave ou destrave a qualquer momento',
+                'prod-soundlock-feat-5': 'Inicia no login, sem ícone no Dock',
+                'prod-soundlock-feat-6': 'Cerca de 20MB de RAM e nada de CPU em repouso',
                 'prod-soundlock-feat-7': 'Sem acesso à rede, sem permissão de microfone; os ajustes ficam no seu Mac',
                 'prod-soundlock-use-1': 'Setups de áudio profissional',
                 'prod-soundlock-use-2': 'Vários dispositivos Bluetooth',
@@ -610,12 +619,11 @@
                 'sl-install-1-desc': 'Baixe o SoundLock.app.zip, descompacte e arraste o SoundLock.app para a pasta Aplicativos.',
                 'sl-install-2-title': '2. Primeira execução (Gatekeeper)',
                 'sl-install-2-desc': 'O app não é assinado. No macOS 14 ou anterior, clique com o botão direito e escolha Abrir duas vezes; no macOS 15 Sequoia, abra Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim. Ou remova a flag de quarentena pelo Terminal:',
-                'sl-more-label': 'Grátis e pronto',
+                'sl-more-label': 'Licença',
                 'sl-more-desc': 'O SoundLock é gratuito para baixar e usar, sem conta, rastreamento ou código de rede. O código-fonte completo está no GitHub, para você ler e compilar. A licença é de código disponível, não de código aberto: você pode inspecionar e compilar, mas não redistribuir. Mantido pela mancan.digital.',
                 'sl-cta-github': 'Ver no GitHub',
                 'sl-cta-coffee': 'Pague um café',
                 'sl-meta-title': 'SoundLock — Trave a prioridade do áudio no macOS',
-                'prod-cenna-kicker': 'macOS · Captura e gravação',
                 'prod-cenna-title': 'Cenna',
                 'prod-cenna-tagline': 'Captura nativa do macOS, com os ajustes que a Apple não oferece.',
                 'prod-cenna-desc': 'Um app leve de barra de menus do macOS para capturas e gravação de tela. Usa a captura nativa, deixa você configurar como captura e gravação funcionam e gasta pouca memória.',
@@ -624,12 +632,12 @@
                 'prod-cenna-feat-3': 'Após a captura: editor, prévia rápida, copiar ou salvar',
                 'prod-cenna-feat-4': 'Gravação MP4 com áudio do sistema, microfone e webcam sobreposta',
                 'prod-cenna-feat-5': 'Editor de timeline: dividir, cortar e acelerar segmentos',
-                'prod-cenna-feat-6': 'Caminhos diretos estáveis em ~15MB de RAM, editor ~38MB',
+                'prod-cenna-feat-6': 'Cerca de 15MB de RAM na captura direta, 38MB no editor',
                 'prod-cenna-feat-7': 'Atalhos globais, início no login, pasta de destino configurável',
                 'prod-cenna-use-1': 'Demos e tours de produto',
                 'prod-cenna-use-2': 'Suporte e relatórios de bug',
-                'prod-cenna-use-3': 'Documentação e updates assíncronos',
-                'prod-cenna-fit': 'Indicado para: times que querem a sensação nativa do macOS numa ferramenta de captura leve',
+                'prod-cenna-use-3': 'Documentação e atualizações assíncronas',
+                'prod-cenna-fit': 'Indicado para: times que querem uma ferramenta de captura leve e com cara de macOS',
                 'prod-cenna-details': 'Ver detalhes',
                 'prod-cenna-cta': 'Baixar',
                 'prod-cenna-cta-github': 'Ver no GitHub',
@@ -653,20 +661,20 @@
                 'cn-memory-desc': 'A captura direta fica estável em cerca de 15MB durante uma sequência inteira de capturas, e o editor se estabiliza em cerca de 38MB, não importa quantas capturas passem por ele. Muitas ferramentas de captura open-source usam centenas de MB e podem passar de 1GB.',
                 'cn-usecases-label': 'Casos de uso',
                 'cn-recording-label': 'Gravação',
-                'cn-rec-1-title': 'Além do padrão da Apple',
+                'cn-rec-1-title': 'Tela, som e câmera juntos',
                 'cn-rec-1-desc': 'Grave MP4 em tela cheia com áudio do sistema, microfone e webcam sobreposta em vários tamanhos e formatos, para aparecer sobre o vídeo em vez de gravar tela e câmera separadamente.',
-                'cn-rec-2-title': 'Qualidade que você controla',
+                'cn-rec-2-title': 'Escolha a qualidade',
                 'cn-rec-2-desc': 'Escolha 30 ou 60 fps e 720p, 1080p, 1440p ou resolução nativa. Configurações menores usam bem menos memória.',
                 'cn-rec-3-title': 'Edite antes de salvar',
-                'cn-rec-3-desc': 'Divida a timeline no playhead, corte apagando segmentos (dá para restaurá-los) e acelere trechos lentos com presets de 1x a 2x, por segmento ou no vídeo inteiro. A prévia é igual à exportação, então o que você vê é o que é salvo.',
+                'cn-rec-3-desc': 'Divida a timeline no playhead, corte apagando segmentos (dá para restaurá-los) e acelere trechos lentos com presets de 1x a 2x, por segmento ou no vídeo inteiro. A prévia é igual à exportação.',
                 'cn-meta-title': 'Cenna — Capturas de tela e gravação leves para macOS',
                 'hero-eyebrow': 'Consultoria de tecnologia',
                 'hero-title-1': 'Automatize operações,',
                 'hero-title-2': 'conecte sistemas e gere resultado.',
-                'hero-desc': 'Automação, IA e software sob medida para pequenas e médias empresas, construídos sobre os seus processos e com os seus dados sob o seu controle.',
+                'hero-desc': 'Trabalhamos com pequenas e médias empresas em automação, IA e software. Partimos dos processos que você já tem, e os seus dados continuam sob o seu controle.',
                 'hero-pain': 'Fluxos manuais, ferramentas desconectadas, entrega lenta.',
                 'hero-cta-primary': 'Solicitar uma conversa',
-                'hero-cta-secondary': 'Explorar capacidades',
+                'hero-cta-secondary': 'Ver nossos produtos',
                 'hero-chip-1': 'Consultoria + execução',
                 'hero-chip-2': 'Atendimento bilíngue EN/PT',
                 'hero-chip-3': 'Atendimento bilíngue EN/PT',
@@ -680,8 +688,7 @@
                 'trust-2': 'Base no Brasil, entrega global',
                 'trust-3': 'IA + automação + software sob medida',
                 'trust-4': 'Desenhado para eficiência operacional',
-                'about-tag': 'Sobre',
-                'about-title': 'Um parceiro da estratégia ao sistema rodando em produção.',
+                'about-title': 'Do primeiro diagnóstico ao sistema funcionando',
                 'about-desc-1': 'Combinamos consultoria estratégica e entrega prática para diagnosticar atritos, desenhar a solução certa e implementá-la.',
                 'about-desc-2': 'Desenhamos e entregamos sistemas que aumentam throughput, visibilidade e capacidade de decisão.',
                 'about-chip-1': 'Entrega parceira da estratégia à implementação',
@@ -691,12 +698,11 @@
                 'about-stat-1-value': 'Eficiência operacional',
                 'about-stat-2-label': 'Modelo de entrega',
                 'about-stat-2-value': 'Consultoria + build',
-                'capabilities-tag': 'Capacidades',
-                'capabilities-title': 'Quatro frentes de trabalho.',
+                'capabilities-title': 'O que fazemos',
                 'capabilities-desc': 'Três áreas principais: estratégia, automação e entrega de software sob medida.',
                 'cap-1-kicker': 'Cluster 01',
                 'cap-1-title': 'Consultoria e estratégia',
-                'cap-1-desc': 'Defina os sistemas certos, as prioridades e o caminho de execução.',
+                'cap-1-desc': 'Avaliamos os sistemas que você tem e ajudamos a decidir o que mudar primeiro.',
                 'cap-1-item-1': 'Planejamento de transformação digital',
                 'cap-1-item-2': 'Avaliação de sistemas',
                 'cap-1-item-3': 'Arquitetura de solução',
@@ -704,23 +710,23 @@
                 'cap-1-fit': 'Ideal para: equipes alinhando operação e tecnologia',
                 'cap-2-kicker': 'Cluster 02',
                 'cap-2-title': 'Automação e IA',
-                'cap-2-desc': 'Reduza atrito operacional com automação prática e IA.',
-                'cap-2-item-1': 'RPA e automação de workflow',
+                'cap-2-desc': 'Automatizamos tarefas repetitivas e usamos IA onde ela ajuda.',
+                'cap-2-item-1': 'RPA e automação de fluxos de trabalho',
                 'cap-2-item-2': 'Integração com IA',
                 'cap-2-item-3': 'Otimização de processos',
                 'cap-2-item-4': 'Sistemas de apoio à decisão',
                 'cap-2-fit': 'Ideal para: equipes reduzindo trabalho manual e latência operacional',
                 'cap-3-kicker': 'Cluster 03',
-                'cap-3-title': 'Entrega de software',
-                'cap-3-desc': 'Construa sistemas sob medida para fluxos reais.',
-                'cap-3-item-1': 'Aplicações web full-stack',
-                'cap-3-item-2': 'Ferramentas desktop e internas',
-                'cap-3-item-3': 'Plataformas cloud-native',
+                'cap-3-title': 'Software sob medida',
+                'cap-3-desc': 'Construímos sistemas a partir do jeito que a sua equipe trabalha.',
+                'cap-3-item-1': 'Aplicações web',
+                'cap-3-item-2': 'Ferramentas internas e de desktop',
+                'cap-3-item-3': 'Plataformas em nuvem',
                 'cap-3-item-4': 'Integrações entre sistemas',
                 'cap-3-fit': 'Ideal para: equipes que precisam de software sob medida e sistemas conectados',
                 'cap-4-kicker': 'Cluster 04',
                 'cap-4-title': 'Compliance e riscos',
-                'cap-4-desc': 'Transforme exigências regulatórias em controles, evidências e monitoramento automatizado.',
+                'cap-4-desc': 'Transformamos exigências regulatórias em controles, evidências e monitoramento automatizado.',
                 'cap-4-item-1': 'Programas de privacidade LGPD / GDPR',
                 'cap-4-item-2': 'Regulação de seguros: SUSEP, PLD/FT, DORA',
                 'cap-4-item-3': 'Automação de compliance e trilhas de auditoria',
@@ -730,30 +736,23 @@
                 'engagement-1': 'Consultoria',
                 'engagement-2': 'Entrega de projeto',
                 'engagement-3': 'Parceria contínua',
-                'outcomes-tag': 'Resultados',
-                'outcomes-title': 'O que muda depois de um projeto.',
                 'outcomes-desc': 'O objetivo é simples: operações mais rápidas, decisões melhores e uma base que escala.',
                 'outcome-1-kicker': 'Resultado 01',
-                'outcome-1-title': 'Operações mais rápidas',
                 'outcome-1-desc': 'Reduza handoffs, tarefas manuais repetidas e atrasos evitáveis nos fluxos centrais.',
                 'outcome-2-kicker': 'Resultado 02',
-                'outcome-2-title': 'Decisões melhores',
                 'outcome-2-desc': 'Aumente visibilidade, coerência entre sistemas e confiança nas decisões operacionais do dia a dia.',
                 'outcome-3-kicker': 'Resultado 03',
-                'outcome-3-title': 'Base escalável',
                 'outcome-3-desc': 'Construa sistemas capazes de sustentar crescimento sem virar o próximo gargalo.',
-                'process-tag': 'Como trabalhamos',
-                'process-title': 'Do diagnóstico ao sistema funcionando.',
                 'process-desc': 'Um caminho claro do diagnóstico ao sistema funcionando.',
                 'process-1-kicker': 'Avaliar',
                 'process-1-title': 'Avaliar',
-                'process-1-desc': 'Mapeamos processos e gargalos.',
+                'process-1-desc': 'Mapeamos como o trabalho é feito e onde ele trava.',
                 'process-2-kicker': 'Desenhar',
                 'process-2-title': 'Desenhar',
-                'process-2-desc': 'Definimos arquitetura e escopo.',
+                'process-2-desc': 'Escolhemos a arquitetura e combinamos o escopo.',
                 'process-3-kicker': 'Implementar',
                 'process-3-title': 'Implementar',
-                'process-3-desc': 'Entregamos e mantemos rodando.',
+                'process-3-desc': 'Colocamos no ar e mantemos funcionando.',
                 'why-tag': 'Por Que Escolhem',
                 'why-title': 'Um modelo de consultoria pensado para compradores que precisam de resultado funcional, não apenas apresentação.',
                 'why-desc': 'Contexto de negócio, profundidade técnica e execução no mesmo projeto.',
@@ -765,9 +764,8 @@
                 'why-3-desc': 'Mantemos foco em continuidade, manutenção e evolução depois do lançamento inicial.',
                 'why-4-title': 'Execução pronta para o mercado global',
                 'why-4-desc': 'Entrega baseada no Brasil com comunicação bilíngue e padrão de execução preparado para clientes internacionais.',
-                'contact-tag': 'Inicie uma conversa',
-                'contact-title': 'Traga o problema e o prazo desejado.',
-                'contact-desc': 'Podemos estruturar consultoria, entrega ou um modelo híbrido conforme o seu estágio atual.',
+                'contact-title': 'Conte o problema e o prazo',
+                'contact-desc': 'Podemos orientar, construir o sistema ou fazer os dois.',
                 'contact-note': 'Conte seu desafio, stack e prazo desejado.',
                 'contact-response': 'Primeira resposta em até 1 dia útil, em média.',
                 'contact-card-label': 'Contato principal',
@@ -777,29 +775,29 @@
                 'footer-email': 'info@mancan.digital',
                 'footer-top': 'Voltar ao topo',
                 'nav-book': 'Solicitar conversa',
-                'bk-tag': "Conversa de diagnóstico gratuita · 30 min",
+                'bk-tag': 'Conversa gratuita de 30 minutos',
                 'bk-title': 'Menos trabalho manual, com automação e software feitos para o jeito que sua empresa funciona.',
-                'bk-intro': 'Em 30 minutos olhamos um processo da sua empresa e mostramos onde automação, IA ou um sistema sob medida podem economizar tempo. Não há compromisso, e não é uma conversa de vendas.',
+                'bk-intro': 'Em 30 minutos olhamos um processo da sua empresa e mostramos onde automação, IA ou um sistema sob medida podem economizar tempo. Você não precisa nos contratar depois.',
                 'bk-cta': "Solicitar conversa de 30 min",
                 'bk-note': 'Online pelo Google Meet ou presencial em Alphaville / Santana de Parnaíba / Barueri. De segunda a sexta, das 14h às 20h (horário de Brasília).',
                 'bk-help-tag': "Como ajudamos",
-                'bk-help-1-title': "Prioridades claras",
-                'bk-help-1-desc': 'Mapeamos como o trabalho acontece hoje e decidimos com você o que vale automatizar primeiro, e o que é melhor deixar como está.',
-                'bk-help-2-title': "Horas de volta toda semana",
-                'bk-help-2-desc': "Automação de fluxos, robôs (RPA) e IA assumem o copia-e-cola, o manuseio de documentos e os follow-ups repetitivos.",
-                'bk-help-3-title': "Sistemas que conversam entre si",
+                'bk-help-1-title': 'O que automatizar primeiro',
+                'bk-help-1-desc': 'Mapeamos como o trabalho é feito hoje e decidimos com você por onde começar e o que deixar como está.',
+                'bk-help-2-title': 'Menos copia e cola',
+                'bk-help-2-desc': 'Fluxos automáticos, robôs (RPA) e IA assumem as cópias repetitivas, a organização de documentos e os retornos.',
+                'bk-help-3-title': 'Sistemas conectados',
                 'bk-help-3-desc': 'Software sob medida e integrações entre seu ERP, loja, planilhas e WhatsApp, com os seus dados sob o seu controle.',
                 'bk-steps-tag': "Como funciona a conversa",
                 'bk-step-1-title': "Você nos mostra um processo",
                 'bk-step-1-desc': "Como funciona hoje, quem faz o quê, quais ferramentas estão envolvidas e onde o tempo se perde.",
-                'bk-step-2-title': 'Sugerimos uma ou duas ideias práticas',
-                'bk-step-2-desc': 'Automações ou integrações concretas, do tamanho e orçamento da sua empresa. Você pode usá-las mesmo que nunca nos contrate.',
-                'bk-step-3-title': "Se fizer sentido, propomos um diagnóstico",
-                'bk-step-3-desc': 'Uma avaliação curta, de escopo fechado, com roadmap priorizado e estimativas.',
+                'bk-step-2-title': 'Sugerimos uma ou duas ideias',
+                'bk-step-2-desc': 'Automações ou integrações do tamanho e do orçamento da sua empresa. Você pode usá-las mesmo que nunca nos contrate.',
+                'bk-step-3-title': 'Se fizer sentido, propomos um diagnóstico',
+                'bk-step-3-desc': 'É uma avaliação curta, de escopo fechado. Você recebe uma lista de prioridades e as estimativas.',
                 'bk-who-tag': "Para quem é",
-                'bk-who-title': "Pequenas e médias empresas que rodam em planilhas, WhatsApp e sistemas que não se falam.",
+                'bk-who-title': 'Pequenas e médias empresas que usam planilhas, WhatsApp e sistemas separados',
                 'bk-who-1-title': "Escritórios de contabilidade",
-                'bk-who-1-desc': "Coleta automática de documentos dos clientes (e-mail/WhatsApp → pastas por cliente e competência); robôs para tarefas repetitivas em portais.",
+                'bk-who-1-desc': 'Documentos dos clientes coletados do e-mail e do WhatsApp em pastas por cliente e competência, e robôs para tarefas repetitivas em portais.',
                 'bk-who-2-title': "Escritórios de advocacia",
                 'bk-who-2-desc': "Monitoramento automático de andamentos processuais com alerta de prazos; contratos gerados a partir de modelos.",
                 'bk-who-3-title': "Clínicas e saúde",
@@ -807,31 +805,19 @@
                 'bk-who-4-title': "Varejo e e-commerce",
                 'bk-who-4-desc': "Estoque sincronizado entre loja, marketplaces e ERP; pedidos e notas fiscais automatizados.",
                 'bk-who-5-title': "Indústria",
-                'bk-who-5-desc': "Apontamentos de produção saindo da planilha para um painel em tempo real; integrações com o seu ERP.",
+                'bk-who-5-desc': 'Apontamentos de produção levados da planilha para um painel em tempo real, e integrações com o seu ERP.',
                 'bk-who-6-title': "Logística e transporte",
                 'bk-who-6-desc': "Portal de rastreio com notificações automáticas; cotação de frete automatizada; comprovante de entrega digital.",
                 'bk-book-tag': "Fale conosco",
                 'bk-book-title': "Conte sobre o seu processo.",
                 'bk-book-desc': "Envie um e-mail para info@mancan.digital com uma linha sobre sua empresa e o processo que quer melhorar. Respondemos para combinar um horário.",
-                'hero-badge': 'consultoria em tecnologia',
-                'hero-line-1': 'Automatize operações.',
-                'hero-line-2': 'Conecte sistemas.',
-                'hero-line-3': 'Entregue software sob medida.',
-                'hero-stat-1': 'desde 2019',
-                'hero-stat-2': 'entrega global',
-                'hero-stat-3': 'bilíngue EN/PT',
-                'hero-live': '● ao vivo',
-                'node-data': 'dados',
-                'node-bots': 'bots',
-                'node-models': 'modelos',
-                'node-connect': 'conectar',
-                'hero-metric-1': 'throughput ↑ 3,2×',
-                'hero-metric-2': 'passos manuais ↓ 78%',
-                'footer-copy': '© 2026 mancan.digital · sede no brasil, disponível no mundo todo.',
+                'hero-line-1': 'Automatizamos tarefas,',
+                'hero-line-2': 'conectamos sistemas',
+                'hero-line-3': 'e criamos software sob medida.',
+                'footer-copy': '© 2026 mancan.digital. Sede no Brasil, atendimento no mundo todo.',
                 'nav-pricing': 'Preços',
                 'nav-blog': 'Blog',
-                'home-blog-tag': 'Do blog',
-                'home-blog-title': 'Ideias práticas de automação para aplicar já.',
+                'home-blog-title': 'Artigos sobre automação para pequenas e médias empresas',
                 'home-blog-desc': 'Artigos curtos e práticos para pequenas e médias empresas.',
                 'home-blog-all': 'Ver todos os artigos',
                 'foot-pricing': 'Preços',
@@ -839,30 +825,14 @@
                 'foot-privacy': 'Privacidade',
                 'foot-refunds': 'Reembolsos',
                 'foot-compliance': 'Compliance',
-                'v-sl-locked': 'travado · troca automática',
                 'v-sl-speakers': '3  Alto-falantes do MacBook',
                 'v-sl-output': 'Prioridade de saída',
-                'v-ba-copy': 'copia e cola',
-                'v-ba-after': 'Depois: um fluxo automatizado',
-                'v-ba-before': 'Antes: repasses manuais',
-                'v-cp-audit': 'Trilha de auditoria',
-                'v-flow-meta': 'fluxo de exemplo · roda 24/7',
-                'v-flow-4': 'Cliente avisado',
-                'v-flow-3': 'ERP atualizado',
-                'v-flow-2': 'IA lê os dados',
-                'v-flow-1': 'E-mail de pedido',
-                'v-hub-sheet': 'Planilhas',
-                'v-hub-gov': 'Portais do governo',
-                'v-hub-cloud': 'Nuvem',
-                'v-hub-ai': 'IA',
-                'v-hub-shop': 'E-commerce',
-                'v-hub-desc': 'Conectamos as ferramentas que você já usa, para os dados circularem sozinhos.',
                 'cp-tag': 'Compliance digital',
                 'cp-title': 'Controles de compliance dentro dos seus sistemas.',
-                'cp-intro': 'Ajudamos seguradoras e empresas de todos os portes a transformar exigências regulatórias em controles, evidências e monitoramento automatizado, para que auditoria deixe de ser correria de última hora.',
+                'cp-intro': 'Ajudamos seguradoras e empresas de todos os portes a transformar exigências regulatórias em controles, evidências e monitoramento automatizado, para você não se preparar para a auditoria na última hora.',
                 'cp-note': 'Online em todo o Brasil e no exterior, ou presencial em Alphaville / Santana de Parnaíba / Barueri.',
                 'cp-what-tag': 'O que fazemos',
-                'cp-what-title': 'Da regulação a controles que funcionam.',
+                'cp-what-title': 'Quatro frentes de compliance',
                 'cp-what-1-title': 'Privacidade de dados (LGPD / GDPR)',
                 'cp-what-1-item-1': 'Mapeamento de dados e registro das operações de tratamento',
                 'cp-what-1-item-2': 'Relatórios de impacto à proteção de dados (RIPD / DPIA)',
@@ -880,11 +850,11 @@
                 'cp-what-4-item-2': 'Coleta automática de evidências e trilhas de auditoria',
                 'cp-what-4-item-3': 'Painéis de reporte regulatório',
                 'cp-who-tag': 'Para quem é',
-                'cp-who-title': 'Compliance na medida certa, de uma empresa de 20 pessoas a uma seguradora regulada.',
+                'cp-who-title': 'De empresas de 20 pessoas a seguradoras reguladas',
                 'cp-who-1-title': 'Seguradoras, corretoras e insurtechs',
                 'cp-who-1-desc': 'Programas regulatórios para empresas supervisionadas pela SUSEP e seguradoras europeias sob o DORA, com controles, evidências e reportes integrados aos seus sistemas.',
                 'cp-who-2-title': 'Pequenas e médias empresas',
-                'cp-who-2-desc': 'Um programa prático de LGPD e segurança, com políticas claras, mapa de dados e rotinas simples de manter. Também deixa você pronto para due diligence de clientes e parceiros.',
+                'cp-who-2-desc': 'Um programa de LGPD e segurança com políticas claras, mapa de dados e rotinas simples de manter. Também prepara você para a due diligence de clientes e parceiros.',
                 'cp-who-3-title': 'Grandes empresas',
                 'cp-who-3-desc': 'Capacidade extra para times de compliance e TI: diagnósticos de aderência, automação de controles, integração de ferramentas de GRC e preparação para auditorias.',
                 'cp-steps-tag': 'Como trabalhamos',
@@ -896,8 +866,8 @@
                 'cp-step-3-desc': 'Monitoramento contínuo, evidências prontas para auditoria e revisões periódicas conforme as regras mudam.',
                 'cp-legal-note': 'Somos uma consultoria de tecnologia e processos. Quando for necessário um parecer jurídico, atuamos junto ao seu advogado.',
                 'cp-cta-tag': 'Comece agora',
-                'cp-cta-title': 'Comece com uma conversa de 30 minutos.',
-                'cp-cta-desc': 'Conte quais normas e auditorias estão na sua mesa. Mostramos por onde começar e o que dá para automatizar.',
+                'cp-cta-title': 'Comece com uma conversa de 30 minutos',
+                'cp-cta-desc': 'Conte com quais normas e auditorias você está lidando. Mostramos por onde começar e o que dá para automatizar.',
                 'legal-tag': 'Jurídico',
                 'pr-tag': 'Preços',
                 'pr-title': 'Preços de produtos e consultoria.',
@@ -907,14 +877,14 @@
                 'pr-cenna-price': 'Preço em breve',
                 'pr-cenna-desc': 'App leve na barra de menus do macOS para capturas de tela e gravação de tela. Compra única, uso vitalício da versão principal adquirida.',
                 'pr-soundlock-tag': 'macOS · Áudio',
-                'pr-soundlock-desc': 'Grátis para baixar e usar. macOS 13+.',
+                'pr-soundlock-desc': 'Para macOS 13 ou posterior.',
                 'pr-onetime': 'compra única',
                 'pr-view': 'Ver detalhes',
                 'pr-consult-h': 'Consultoria',
-                'pr-consult-tag': 'Consultoria · Entrega · Híbrido',
+                'pr-consult-tag': 'Consultoria, desenvolvimento ou os dois',
                 'pr-consult-title': 'Projetos sob medida',
                 'pr-consult-sub': 'Orçado por projeto',
-                'pr-consult-desc': 'A consultoria é orçada pelo escopo e prazo do projeto: escopo fechado, retainer ou uma combinação dos dois. Envie o problema e o prazo e mandamos um orçamento.',
+                'pr-consult-desc': 'O preço depende do escopo e do prazo: projeto de escopo fechado, contrato recorrente ou uma combinação dos dois. Envie o problema e o prazo e mandamos um orçamento.',
                 'pr-quote': 'Solicitar orçamento',
                 'tos-title': 'Termos de Serviço',
                 'legal-updated': 'Última atualização: 8 de julho de 2026',
@@ -1038,6 +1008,22 @@
             location.href = langUrl(lang);
         }
 
+        // Pages without their own phone menu get one built from the desktop links.
+        function buildMobileNav() {
+            const links = document.querySelector('.desktop-nav');
+            if (!links || document.getElementById('hamburger')) return;
+            const menu = pageLang === 'pt' ? 'Abrir menu' : 'Open menu';
+            links.parentElement.lastElementChild.insertAdjacentHTML(
+                'beforeend',
+                `<button type="button" class="hamburger" id="hamburger" aria-label="${menu}"><span></span><span></span><span></span></button>`
+            );
+            const lang = document.querySelector('.lang-toggle');
+            document.querySelector('.site-nav').insertAdjacentHTML(
+                'afterend',
+                `<div class="mobile-overlay" id="mobile-overlay"></div><div class="mobile-nav" id="mobile-nav">${links.innerHTML.replace(/nav-link/g, 'nav-link mobile-link')}<div class="flex gap-1 mt-4">${lang ? lang.innerHTML : ''}</div></div>`
+            );
+        }
+
         function initMobileNav() {
             const hamburger = document.getElementById('hamburger');
             const mobileNav = document.getElementById('mobile-nav');
@@ -1046,14 +1032,17 @@
 
             if (!hamburger || !mobileNav || !mobileOverlay) return;
 
+            hamburger.setAttribute('aria-expanded', 'false');
+
             function toggleNav() {
-                hamburger.classList.toggle('open');
+                hamburger.setAttribute('aria-expanded', String(hamburger.classList.toggle('open')));
                 mobileNav.classList.toggle('open');
                 mobileOverlay.classList.toggle('open');
                 document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
             }
 
             function closeNav() {
+                hamburger.setAttribute('aria-expanded', 'false');
                 hamburger.classList.remove('open');
                 mobileNav.classList.remove('open');
                 mobileOverlay.classList.remove('open');
@@ -1063,21 +1052,6 @@
             hamburger.addEventListener('click', toggleNav);
             mobileOverlay.addEventListener('click', closeNav);
             mobileLinks.forEach((link) => link.addEventListener('click', closeNav));
-        }
-
-        function initScrollAnimations() {
-            const observer = new IntersectionObserver(
-                (entries) => {
-                    entries.forEach((entry) => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('visible');
-                        }
-                    });
-                },
-                { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
-            );
-
-            document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
         }
 
         function initSmoothScroll() {
@@ -1127,96 +1101,20 @@
             );
         }
 
-        function initDeck() {
-            if (!document.body.classList.contains('deck')) return;
-            const slides = [...document.querySelectorAll('.slide')];
-            const deckMq = matchMedia('(min-width: 900px) and (min-height: 640px)');
-            const navH = () => document.querySelector('.site-nav').offsetHeight;
-            const motion = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
-            const pad = (n) => String(n).padStart(2, '0');
-            let lockedUntil = 0;
-            const go = (i) => {
-                const slide = slides[Math.max(0, Math.min(slides.length - 1, i))];
-                window.scrollTo({ top: slide.getBoundingClientRect().top + window.scrollY - navH(), behavior: motion() });
-                lockedUntil = Date.now() + 800;
-            };
-
-            const nav = document.createElement('nav');
-            nav.className = 'deck-dots';
-            nav.setAttribute('aria-label', pageLang === 'pt' ? 'Seções' : 'Sections');
-            const dots = slides.map((slide, i) => {
-                const b = document.createElement('button');
-                b.type = 'button';
-                const label = slide.querySelector('.section-label')?.textContent.trim() || 'mancan.digital';
-                b.setAttribute('aria-label', label);
-                b.title = label;
-                b.addEventListener('click', () => go(i));
-                nav.appendChild(b);
-                return b;
-            });
-            const count = document.createElement('div');
-            count.className = 'deck-count';
-            count.setAttribute('aria-hidden', 'true');
-            nav.appendChild(count);
-            document.body.appendChild(nav);
-
-            let current = 0;
-            const setCurrent = (i) => {
-                current = i;
-                slides.forEach((s, j) => s.classList.toggle('is-current', j === i));
-                dots.forEach((d, j) => d.setAttribute('aria-current', String(j === i)));
-                count.innerHTML = `<b>${pad(i + 1)}</b> / ${pad(slides.length)}`;
-            };
-            setCurrent(0);
-            const io = new IntersectionObserver(
-                (entries) => entries.forEach((e) => e.isIntersecting && setCurrent(slides.indexOf(e.target))),
-                { rootMargin: '-50% 0px -50% 0px' }
+        // The phone bar repeats the page's main button, so it shows only while none is on screen.
+        function initCtaBar() {
+            const bar = document.querySelector('.mobile-cta-bar');
+            if (!bar) return;
+            const onScreen = new Set();
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((e) => onScreen[e.isIntersecting ? 'add' : 'delete'](e.target));
+                bar.classList.toggle('show', onScreen.size === 0);
+            }, { rootMargin: '-72px 0px 0px 0px' });
+            const mainButtons = [...document.querySelectorAll('.btn-primary')].filter(
+                (btn) => !btn.closest('.mobile-cta-bar, .mobile-nav, .site-nav')
             );
-            slides.forEach((s) => io.observe(s));
-
-            // A slide taller than the screen scrolls natively until its edge is reached.
-            const atEdge = (down) => {
-                const r = slides[current].getBoundingClientRect();
-                return down ? r.bottom <= innerHeight + 2 : r.top >= navH() - 2;
-            };
-            const step = (down) => {
-                const next = current + (down ? 1 : -1);
-                if (next < 0 || next >= slides.length) return false;
-                go(next);
-                return true;
-            };
-
-            // Mouse wheels move one slide per notch. Trackpads keep native scrolling,
-            // and CSS scroll-snap settles them on a slide when the gesture ends.
-            let lastTrackpad = 0;
-            window.addEventListener(
-                'wheel',
-                (e) => {
-                    if (!deckMq.matches || e.ctrlKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
-                    const notch = e.deltaMode === 1 || (e.wheelDeltaY && Math.abs(e.wheelDeltaY) % 120 === 0);
-                    if (!notch || Date.now() - lastTrackpad < 400) {
-                        lastTrackpad = Date.now();
-                        return;
-                    }
-                    if (Date.now() < lockedUntil) {
-                        e.preventDefault();
-                        return;
-                    }
-                    const down = e.deltaY > 0;
-                    if (!atEdge(down)) return;
-                    if (step(down)) e.preventDefault();
-                },
-                { passive: false }
-            );
-
-            document.addEventListener('keydown', (e) => {
-                if (!deckMq.matches || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
-                if (e.target.closest('input, textarea, select, [contenteditable]')) return;
-                const down = e.key === 'ArrowDown' || e.key === 'PageDown';
-                const up = e.key === 'ArrowUp' || e.key === 'PageUp';
-                if ((!down && !up) || !atEdge(down)) return;
-                if (step(down)) e.preventDefault();
-            });
+            bar.classList.toggle('show', !mainButtons.length);
+            mainButtons.forEach((btn) => observer.observe(btn));
         }
 
         function showToast(message) {
@@ -1263,11 +1161,11 @@
                 location.replace(langUrl(pref));
                 return;
             }
+            buildMobileNav();
             applyLang(pageLang);
             initMobileNav();
-            initScrollAnimations();
             initSmoothScroll();
             initActiveNav();
             initEmailCopy();
-            initDeck();
+            initCtaBar();
         });

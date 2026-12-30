@@ -49,7 +49,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
         rel="stylesheet"
     />
     <link rel="stylesheet" href="../../styles.css" />
@@ -58,8 +58,8 @@
 <body class="antialiased">
     <div class="shell">
         <nav class="site-nav">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex items-center justify-between gap-4 h-20">
+            <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                <div class="flex items-center justify-between gap-4 h-[4.5rem]">
                     <a href="../index.html" class="flex items-center gap-3">
                         <span class="brand-mark">
                             <img src="../../logo-symbol.png" alt="mancan.digital" class="w-full h-full object-contain" />
@@ -68,9 +68,9 @@
                     </a>
 
                     <div class="desktop-nav hidden md:flex items-center gap-7">
-                        <a href="../index.html#about" class="nav-link" data-i18n="nav-about">Sobre</a>
-                        <a href="../index.html#services" class="nav-link" data-i18n="nav-services">Serviços</a>
                         <a href="../index.html#products" class="nav-link" data-i18n="nav-products">Produtos</a>
+                        <a href="../index.html#services" class="nav-link" data-i18n="nav-services">Serviços</a>
+                        <a href="../index.html#about" class="nav-link" data-i18n="nav-about">Sobre</a>
                         <a href="../pricing.html" class="nav-link" data-i18n="nav-pricing">Preços</a>
                         <a href="../blog/index.html" class="nav-link" data-i18n="nav-blog">Blog</a>
                         <a href="../index.html#contact" class="nav-link" data-i18n="nav-contact">Contato</a>
@@ -97,9 +97,9 @@
         <div class="mobile-overlay" id="mobile-overlay"></div>
         <div class="mobile-nav" id="mobile-nav">
             <div class="flex flex-col gap-4">
-                <a href="../index.html#about" class="nav-link mobile-link text-lg" data-i18n="nav-about">Sobre</a>
-                <a href="../index.html#services" class="nav-link mobile-link text-lg" data-i18n="nav-services">Serviços</a>
                 <a href="../index.html#products" class="nav-link mobile-link text-lg" data-i18n="nav-products">Produtos</a>
+                <a href="../index.html#services" class="nav-link mobile-link text-lg" data-i18n="nav-services">Serviços</a>
+                <a href="../index.html#about" class="nav-link mobile-link text-lg" data-i18n="nav-about">Sobre</a>
                 <a href="../pricing.html" class="nav-link mobile-link text-lg" data-i18n="nav-pricing">Preços</a>
                 <a href="../blog/index.html" class="nav-link mobile-link text-lg" data-i18n="nav-blog">Blog</a>
                 <a href="../index.html#contact" class="nav-link mobile-link text-lg" data-i18n="nav-contact">Contato</a>
@@ -118,10 +118,10 @@
 
         <main>
             <header class="pt-10 pb-8 sm:pt-14 sm:pb-12">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
                     <a href="../index.html#products" class="footer-link text-sm font-semibold" data-i18n="sl-back">← mancan.digital</a>
                     <div class="hero-grid mt-6">
-                        <div class="hero-copy fade-in">
+                        <div class="hero-copy">
                             <span class="eyebrow">
                                 <span class="eyebrow-dot"></span>
                                 <span data-i18n="sl-hero-eyebrow">Produto · App da barra de menus do macOS</span>
@@ -145,7 +145,7 @@
                             </div>
                         </div>
 
-                        <div class="hero-panel fade-in flex items-center justify-center">
+                        <div class="hero-panel flex items-center justify-center">
                             <img
                                 src="../../logo-symbol.png"
                                 alt="Ícone do app SoundLock"
@@ -157,8 +157,8 @@
             </header>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="max-w-3xl fade-in">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <div class="max-w-3xl">
                         <span class="section-label"><span data-i18n="sl-overview-label">Visão geral</span></span>
                         <p class="mt-5 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-1">O macOS escolhe o dispositivo de áudio padrão pelas próprias regras. Conecte um monitor, ligue os AirPods ou entre numa chamada, e o alto-falante ou microfone errado pode ficar ativo. O SoundLock troca de volta.</p>
                         <p class="mt-4 text-lg text-[var(--brand-muted)]" data-i18n="sl-overview-2">Você ordena seus dispositivos de saída e entrada uma vez. O SoundLock escuta os eventos de dispositivo do CoreAudio e restaura o seu preferido disponível assim que o macOS troca. Ele reage a eventos em vez de fazer polling, então usa cerca de 20MB de RAM e nada de CPU em repouso.</p>
@@ -167,22 +167,22 @@
             </section>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <div class="text-sm font-extrabold uppercase tracking-[0.12em] text-[var(--brand-muted-2)]" data-i18n="sl-features-label">Recursos</div>
                             <ul>
                                 <li><span data-i18n="prod-soundlock-feat-1">Listas de prioridade ordenáveis por arrastar e soltar</span></li>
-                                <li><span data-i18n="prod-soundlock-feat-2">Persistência offline entre reinicializações</span></li>
+                                <li><span data-i18n="prod-soundlock-feat-2">Mantém a ordem depois de reiniciar, sem internet</span></li>
                                 <li><span data-i18n="prod-soundlock-feat-3">Controle de volume e mudo pela barra de menus</span></li>
-                                <li><span data-i18n="prod-soundlock-feat-4">Botão de trava para bloquear ou liberar a qualquer momento</span></li>
-                                <li><span data-i18n="prod-soundlock-feat-5">Inicia no login sem ocupar o Dock</span></li>
-                                <li><span data-i18n="prod-soundlock-feat-6">Orientado a eventos do CoreAudio: ~20MB de RAM, 0% de CPU em repouso</span></li>
+                                <li><span data-i18n="prod-soundlock-feat-4">Trave ou destrave a qualquer momento</span></li>
+                                <li><span data-i18n="prod-soundlock-feat-5">Inicia no login, sem ícone no Dock</span></li>
+                                <li><span data-i18n="prod-soundlock-feat-6">Cerca de 20MB de RAM e nada de CPU em repouso</span></li>
                                 <li><span data-i18n="prod-soundlock-feat-7">Sem acesso à rede, sem permissão de microfone; os ajustes ficam no seu Mac</span></li>
                             </ul>
                         </article>
 
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <div class="text-sm font-extrabold uppercase tracking-[0.12em] text-[var(--brand-muted-2)]" data-i18n="sl-privacy-label">Privacidade</div>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-privacy-desc">O SoundLock nunca lê dados de áudio, nunca pede permissão de microfone e não tem código de rede. As preferências ficam salvas localmente via UserDefaults, e não há telemetria nem analytics.</p>
                             <div class="text-sm font-extrabold uppercase tracking-[0.12em] text-[var(--brand-muted-2)] mt-6" data-i18n="sl-usecases-label">Casos de uso</div>
@@ -198,12 +198,12 @@
             </section>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="max-w-3xl fade-in">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <div class="max-w-3xl">
                         <span class="section-label"><span data-i18n="sl-install-label">Instalação</span></span>
                     </div>
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6 mt-8">
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="sl-install-1-title">1. Baixar e descompactar</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-install-1-desc">Baixe o SoundLock.app.zip, descompacte e arraste o SoundLock.app para a pasta Aplicativos.</p>
                             <h3 class="text-xl font-bold mt-6" data-i18n="sl-install-2-title">2. Primeira execução (Gatekeeper)</h3>
@@ -211,8 +211,8 @@
                             <pre class="code-block"><code>xattr -dr com.apple.quarantine /Applications/SoundLock.app</code></pre>
                         </article>
 
-                        <article class="capability-card fade-in">
-                            <h3 class="text-xl font-bold" data-i18n="sl-more-label">Grátis e pronto</h3>
+                        <article class="capability-card">
+                            <h3 class="text-xl font-bold" data-i18n="sl-more-label">Licença</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="sl-more-desc">O SoundLock é gratuito para baixar e usar, sem conta, rastreamento ou código de rede. O código-fonte completo está no GitHub, para você ler e compilar. A licença é de código disponível, não de código aberto: você pode inspecionar e compilar, mas não redistribuir. Mantido pela mancan.digital.</p>
                             <div class="mt-6 flex flex-col sm:flex-row gap-3">
                                 <a href="https://github.com/lucasmancan/SoundLock/releases/latest" target="_blank" rel="noopener" class="btn-primary" data-i18n="sl-download">Baixar SoundLock</a>
@@ -226,7 +226,7 @@
         </main>
 
         <footer class="py-12 border-t border-[var(--brand-border)]">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto px-6 sm:px-8">
                 <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                     <a href="../index.html" class="flex items-center gap-3">
                         <span class="brand-mark !w-10 !h-10 !rounded-xl !p-2">
@@ -235,7 +235,7 @@
                         <span class="brand-wordmark !block">mancan<span class="brand-gradient">.digital</span></span>
                     </a>
                     <p class="text-sm font-semibold text-[var(--brand-muted)]">&copy; 2026 mancan.digital. All rights reserved.</p>
-                    <div class="flex items-center gap-6">
+                    <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
                         <a href="../index.html#products" class="footer-link text-sm" data-i18n="nav-products">Produtos</a>
                         <a href="../blog/index.html" class="footer-link text-sm">Blog</a>
                         <a href="../pricing.html" class="footer-link text-sm" data-i18n="foot-pricing">Preços</a>
