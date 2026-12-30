@@ -49,7 +49,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
         rel="stylesheet"
     />
     <link rel="stylesheet" href="../../styles.css" />
@@ -58,8 +58,8 @@
 <body class="antialiased">
     <div class="shell">
         <nav class="site-nav">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex items-center justify-between gap-4 h-20">
+            <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                <div class="flex items-center justify-between gap-4 h-[4.5rem]">
                     <a href="../index.html" class="flex items-center gap-3">
                         <span class="brand-mark">
                             <img src="../../logo-symbol.png" alt="mancan.digital" class="w-full h-full object-contain" />
@@ -68,9 +68,9 @@
                     </a>
 
                     <div class="desktop-nav hidden md:flex items-center gap-7">
-                        <a href="../index.html#about" class="nav-link" data-i18n="nav-about">Sobre</a>
-                        <a href="../index.html#services" class="nav-link" data-i18n="nav-services">Serviços</a>
                         <a href="../index.html#products" class="nav-link" data-i18n="nav-products">Produtos</a>
+                        <a href="../index.html#services" class="nav-link" data-i18n="nav-services">Serviços</a>
+                        <a href="../index.html#about" class="nav-link" data-i18n="nav-about">Sobre</a>
                         <a href="../pricing.html" class="nav-link" data-i18n="nav-pricing">Preços</a>
                         <a href="../blog/index.html" class="nav-link" data-i18n="nav-blog">Blog</a>
                         <a href="../index.html#contact" class="nav-link" data-i18n="nav-contact">Contato</a>
@@ -97,9 +97,9 @@
         <div class="mobile-overlay" id="mobile-overlay"></div>
         <div class="mobile-nav" id="mobile-nav">
             <div class="flex flex-col gap-4">
-                <a href="../index.html#about" class="nav-link mobile-link text-lg" data-i18n="nav-about">Sobre</a>
-                <a href="../index.html#services" class="nav-link mobile-link text-lg" data-i18n="nav-services">Serviços</a>
                 <a href="../index.html#products" class="nav-link mobile-link text-lg" data-i18n="nav-products">Produtos</a>
+                <a href="../index.html#services" class="nav-link mobile-link text-lg" data-i18n="nav-services">Serviços</a>
+                <a href="../index.html#about" class="nav-link mobile-link text-lg" data-i18n="nav-about">Sobre</a>
                 <a href="../pricing.html" class="nav-link mobile-link text-lg" data-i18n="nav-pricing">Preços</a>
                 <a href="../blog/index.html" class="nav-link mobile-link text-lg" data-i18n="nav-blog">Blog</a>
                 <a href="../index.html#contact" class="nav-link mobile-link text-lg" data-i18n="nav-contact">Contato</a>
@@ -117,10 +117,10 @@
 
         <main>
             <header class="pt-10 pb-8 sm:pt-14 sm:pb-12">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
                     <a href="../index.html#products" class="footer-link text-sm font-semibold" data-i18n="cn-back">← mancan.digital</a>
                     <div class="hero-grid mt-6">
-                        <div class="hero-copy fade-in">
+                        <div class="hero-copy">
                             <span class="eyebrow">
                                 <span class="eyebrow-dot"></span>
                                 <span data-i18n="el-hero-eyebrow">Produto · Contas da casa</span>
@@ -133,7 +133,7 @@
                             </div>
                             <p class="mt-4 text-sm text-[var(--brand-muted)]" data-i18n="el-hero-note">Em teste fechado: novas contas são por convite. A calculadora é aberta a todos, sem cadastro.</p>
                         </div>
-                        <div class="fade-in flex items-center justify-center">
+                        <div class="flex items-center justify-center">
                             <img src="../../products/assets/eilara-lara.svg" alt="Lara, a gata, deitada na almofada" class="el-lara" width="670" height="395" />
                         </div>
                     </div>
@@ -141,21 +141,21 @@
             </header>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="max-w-3xl fade-in">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <div class="max-w-3xl">
                         <span class="section-label" data-i18n="el-month-label">Como funciona</span>
                         <h2 class="text-3xl sm:text-4xl font-semibold leading-tight mt-4" data-i18n="el-month-title">Um mês na casa, do começo ao fim</h2>
                     </div>
                     <div class="grid md:grid-cols-3 gap-5 sm:gap-6 mt-8">
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="el-step-1-title">Lance em segundos</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="el-step-1-desc">Valor, o que foi, pronto. Ou importe o extrato em OFX ou CSV e escolha o que é da casa.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="el-step-2-title">Cartões e conta conjunta, juntos</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="el-step-2-desc">Cada despesa mostra de onde o dinheiro saiu. O que veio da conta conjunta não entra no acerto.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="el-step-3-title">Feche o mês</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="el-step-3-desc">Veja quanto cada pessoa pagou, qual era a parte dela e o que falta equilibrar.</p>
                         </article>
@@ -164,18 +164,18 @@
             </section>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <span class="section-label fade-in" data-i18n="el-screens-label">Telas</span>
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <span class="section-label" data-i18n="el-screens-label">Telas</span>
                     <div class="el-shots mt-8">
-                        <figure class="fade-in">
+                        <figure>
                             <img src="../../products/assets/eilara-home.webp" alt="Tela do mês no Ei, Lara!" class="cs-shot" loading="lazy" decoding="async" width="1600" height="1000" />
                             <figcaption class="mt-4 text-sm text-[var(--brand-muted)]" data-i18n="el-shot-1">O mês até agora: quem envia quanto para quem e cada despesa. Os dados são um exemplo.</figcaption>
                         </figure>
-                        <figure class="fade-in">
+                        <figure>
                             <img src="../../products/assets/eilara-spend.webp" alt="Tela de gastos do Ei, Lara!" class="cs-shot" loading="lazy" decoding="async" width="1600" height="1000" />
                             <figcaption class="mt-4 text-sm text-[var(--brand-muted)]" data-i18n="el-shot-2">Para onde o dinheiro foi, por categoria.</figcaption>
                         </figure>
-                        <figure class="fade-in el-phone">
+                        <figure class="el-phone">
                             <img src="../../products/assets/eilara-phone.webp" alt="Tela do mês no Ei, Lara! no celular" class="cs-shot" loading="lazy" decoding="async" width="780" height="1688" />
                             <figcaption class="mt-4 text-sm text-[var(--brand-muted)]" data-i18n="el-shot-3">O mesmo mês no celular.</figcaption>
                         </figure>
@@ -184,18 +184,18 @@
             </section>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <span class="section-label fade-in" data-i18n="el-features-label">O que faz</span>
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <span class="section-label" data-i18n="el-features-label">O que faz</span>
                     <div class="grid md:grid-cols-3 gap-5 sm:gap-6 mt-8">
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="el-feat-1-title">A divisão que vocês combinaram</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="el-feat-1-desc">Meio a meio, pela renda ou com as porcentagens que quiserem. Também dá para mudar uma despesa só.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="el-feat-2-title">Despesas a partir de uma foto</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="el-feat-2-desc">Uma foto, um print ou um PDF vira um rascunho de despesa, e nada é salvo antes de você confirmar. A IA é opcional: o aplicativo inteiro funciona sem ela.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="el-feat-3-title">Cada um vê o que deve ver</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="el-feat-3-desc">O que você marca como seu na importação continua seu. A casa não vê, nem a sua renda.</p>
                         </article>
@@ -204,8 +204,8 @@
             </section>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="cta-shell fade-in">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <div class="cta-shell">
                         <h2 class="text-3xl sm:text-4xl font-bold leading-tight max-w-2xl mx-auto mb-4" data-i18n="el-close-title">Como ficaria a divisão na sua casa?</h2>
                         <p class="text-muted font-display max-w-xl mx-auto mb-8" data-i18n="el-close-desc">Coloquem a renda de cada um e vejam como as contas podem ser divididas. A renda fica só no seu aparelho.</p>
                         <a href="https://eilara.mancan.digital/" target="_blank" rel="noopener" class="btn-primary" data-i18n="prod-eilara-site">Fazer a conta</a>
@@ -215,7 +215,7 @@
         </main>
 
         <footer class="py-12 border-t border-[var(--brand-border)]">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto px-6 sm:px-8">
                 <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                     <a href="../index.html" class="flex items-center gap-3">
                         <span class="brand-mark !w-10 !h-10 !rounded-xl !p-2">
@@ -224,7 +224,7 @@
                         <span class="brand-wordmark !block">mancan<span class="brand-gradient">.digital</span></span>
                     </a>
                     <p class="text-sm font-semibold text-[var(--brand-muted)]">&copy; 2026 mancan.digital. All rights reserved.</p>
-                    <div class="flex items-center gap-6">
+                    <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
                         <a href="../index.html#products" class="footer-link text-sm" data-i18n="nav-products">Produtos</a>
                         <a href="../blog/index.html" class="footer-link text-sm">Blog</a>
                         <a href="../pricing.html" class="footer-link text-sm" data-i18n="foot-pricing">Preços</a>

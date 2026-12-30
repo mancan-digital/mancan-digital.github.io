@@ -29,7 +29,7 @@
     <link rel="icon" type="image/png" href="../logo-symbol.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../styles.css" />
     <link rel="stylesheet" href="../tw.css" />
 </head>
@@ -43,9 +43,9 @@
                         <span class="brand-wordmark">mancan<span class="text-muted-2">.digital</span></span>
                     </a>
                     <div class="desktop-nav hidden md:flex items-center gap-7">
-                        <a href="index.html#about" class="nav-link" data-i18n="nav-about">Sobre</a>
-                        <a href="index.html#services" class="nav-link" data-i18n="nav-services">Serviços</a>
                         <a href="index.html#products" class="nav-link" data-i18n="nav-products">Produtos</a>
+                        <a href="index.html#services" class="nav-link" data-i18n="nav-services">Serviços</a>
+                        <a href="index.html#about" class="nav-link" data-i18n="nav-about">Sobre</a>
                         <a href="pricing.html" class="nav-link" data-i18n="nav-pricing">Preços</a>
                         <a href="blog/index.html" class="nav-link" data-i18n="nav-blog">Blog</a>
                         <a href="index.html#contact" class="nav-link" data-i18n="nav-contact">Contato</a>
@@ -64,9 +64,9 @@
         <main>
             <!-- HERO -->
             <div class="max-w-4xl mx-auto px-6 sm:px-8 pt-16 pb-10">
-                <div class="section-label mb-4" data-i18n="bk-tag">Conversa de diagnóstico gratuita · 30 min</div>
+                <div class="section-label mb-4" data-i18n="bk-tag">Conversa gratuita de 30 minutos</div>
                 <h1 class="hero-title mb-5" data-i18n="bk-title">Menos trabalho manual, com automação e software feitos para o jeito que sua empresa funciona.</h1>
-                <p class="hero-sub" data-i18n="bk-intro">Em 30 minutos olhamos um processo da sua empresa e mostramos onde automação, IA ou um sistema sob medida podem economizar tempo. Não há compromisso, e não é uma conversa de vendas.</p>
+                <p class="hero-sub" data-i18n="bk-intro">Em 30 minutos olhamos um processo da sua empresa e mostramos onde automação, IA ou um sistema sob medida podem economizar tempo. Você não precisa nos contratar depois.</p>
                 <div class="flex flex-wrap gap-3 items-center mt-2">
                     <a href="mailto:info@mancan.digital?subject=Discovery%20call" class="btn-primary !text-[1.05rem] !px-7 !py-4" data-i18n="bk-cta">Solicitar conversa de 30 min</a>
                 </div>
@@ -74,20 +74,20 @@
             </div>
 
             <!-- WHAT WE DELIVER -->
-            <section class="border-t border-white/[0.06]">
+            <section class="border-t border-[var(--brand-border)]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 py-14">
                     <div class="section-label mb-3" data-i18n="bk-help-tag">Como ajudamos</div>
                     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-[18px]">
                         <article class="capability-card">
-                            <h3 class="text-xl font-semibold mb-2" data-i18n="bk-help-1-title">Prioridades claras</h3>
-                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-help-1-desc">Mapeamos como o trabalho acontece hoje e decidimos com você o que vale automatizar primeiro, e o que é melhor deixar como está.</p>
+                            <h3 class="text-xl font-semibold mb-2" data-i18n="bk-help-1-title">O que automatizar primeiro</h3>
+                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-help-1-desc">Mapeamos como o trabalho é feito hoje e decidimos com você por onde começar e o que deixar como está.</p>
                         </article>
                         <article class="capability-card">
-                            <h3 class="text-xl font-semibold mb-2" data-i18n="bk-help-2-title">Horas de volta toda semana</h3>
-                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-help-2-desc">Automação de fluxos, robôs (RPA) e IA assumem o copia-e-cola, o manuseio de documentos e os follow-ups repetitivos.</p>
+                            <h3 class="text-xl font-semibold mb-2" data-i18n="bk-help-2-title">Menos copia e cola</h3>
+                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-help-2-desc">Fluxos automáticos, robôs (RPA) e IA assumem as cópias repetitivas, a organização de documentos e os retornos.</p>
                         </article>
                         <article class="capability-card">
-                            <h3 class="text-xl font-semibold mb-2" data-i18n="bk-help-3-title">Sistemas que conversam entre si</h3>
+                            <h3 class="text-xl font-semibold mb-2" data-i18n="bk-help-3-title">Sistemas conectados</h3>
                             <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-help-3-desc">Software sob medida e integrações entre seu ERP, loja, planilhas e WhatsApp, com os seus dados sob o seu controle.</p>
                         </article>
                     </div>
@@ -95,7 +95,7 @@
             </section>
 
             <!-- HOW THE CALL WORKS -->
-            <section class="border-t border-white/[0.06]">
+            <section class="border-t border-[var(--brand-border)]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 py-14">
                     <div class="section-label mb-3" data-i18n="bk-steps-tag">Como funciona a conversa</div>
                     <div class="timeline">
@@ -109,30 +109,30 @@
                         <article class="timeline-card">
                             <div class="flex items-center gap-3 mb-4">
                                 <span class="step-index">02</span>
-                                <h3 class="text-lg font-semibold" data-i18n="bk-step-2-title">Sugerimos uma ou duas ideias práticas</h3>
+                                <h3 class="text-lg font-semibold" data-i18n="bk-step-2-title">Sugerimos uma ou duas ideias</h3>
                             </div>
-                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-step-2-desc">Automações ou integrações concretas, do tamanho e orçamento da sua empresa. Você pode usá-las mesmo que nunca nos contrate.</p>
+                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-step-2-desc">Automações ou integrações do tamanho e do orçamento da sua empresa. Você pode usá-las mesmo que nunca nos contrate.</p>
                         </article>
                         <article class="timeline-card">
                             <div class="flex items-center gap-3 mb-4">
                                 <span class="step-index">03</span>
                                 <h3 class="text-lg font-semibold" data-i18n="bk-step-3-title">Se fizer sentido, propomos um diagnóstico</h3>
                             </div>
-                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-step-3-desc">Uma avaliação curta, de escopo fechado, com roadmap priorizado e estimativas.</p>
+                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-step-3-desc">É uma avaliação curta, de escopo fechado. Você recebe uma lista de prioridades e as estimativas.</p>
                         </article>
                     </div>
                 </div>
             </section>
 
             <!-- WHO IT'S FOR -->
-            <section class="border-t border-white/[0.06]">
+            <section class="border-t border-[var(--brand-border)]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 py-14">
                     <div class="section-label mb-3" data-i18n="bk-who-tag">Para quem é</div>
-                    <h2 class="text-3xl sm:text-4xl font-semibold leading-tight max-w-3xl mb-9" data-i18n="bk-who-title">Pequenas e médias empresas que rodam em planilhas, WhatsApp e sistemas que não se falam.</h2>
+                    <h2 class="text-3xl sm:text-4xl font-semibold leading-tight max-w-3xl mb-9" data-i18n="bk-who-title">Pequenas e médias empresas que usam planilhas, WhatsApp e sistemas separados</h2>
                     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-[18px]">
                         <div class="outcome-card">
                             <h3 class="text-lg font-semibold mb-2" data-i18n="bk-who-1-title">Escritórios de contabilidade</h3>
-                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-who-1-desc">Coleta automática de documentos dos clientes (e-mail/WhatsApp → pastas por cliente e competência); robôs para tarefas repetitivas em portais.</p>
+                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-who-1-desc">Documentos dos clientes coletados do e-mail e do WhatsApp em pastas por cliente e competência, e robôs para tarefas repetitivas em portais.</p>
                         </div>
                         <div class="outcome-card">
                             <h3 class="text-lg font-semibold mb-2" data-i18n="bk-who-2-title">Escritórios de advocacia</h3>
@@ -148,7 +148,7 @@
                         </div>
                         <div class="outcome-card">
                             <h3 class="text-lg font-semibold mb-2" data-i18n="bk-who-5-title">Indústria</h3>
-                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-who-5-desc">Apontamentos de produção saindo da planilha para um painel em tempo real; integrações com o seu ERP.</p>
+                            <p class="text-[0.92rem] text-muted font-display leading-relaxed" data-i18n="bk-who-5-desc">Apontamentos de produção levados da planilha para um painel em tempo real, e integrações com o seu ERP.</p>
                         </div>
                         <div class="outcome-card">
                             <h3 class="text-lg font-semibold mb-2" data-i18n="bk-who-6-title">Logística e transporte</h3>
@@ -159,7 +159,7 @@
             </section>
 
             <!-- BOOK -->
-            <section id="book" class="border-t border-white/[0.06]">
+            <section id="book" class="border-t border-[var(--brand-border)]">
                 <div class="max-w-6xl mx-auto px-6 sm:px-8 pt-16 pb-16">
                     <div class="cta-shell">
                         <div class="section-label justify-center mb-4" data-i18n="bk-book-tag">Fale conosco</div>
@@ -173,9 +173,9 @@
             </section>
         </main>
 
-        <footer class="border-t border-white/[0.06]">
+        <footer class="border-t border-[var(--brand-border)]">
             <div class="max-w-6xl mx-auto px-6 sm:px-8 py-10 flex flex-wrap justify-between gap-4 items-center">
-                <span class="footer-link" data-i18n="footer-copy">© 2026 mancan.digital · sede no brasil, disponível no mundo todo.</span>
+                <span class="footer-link" data-i18n="footer-copy">© 2026 mancan.digital. Sede no Brasil, atendimento no mundo todo.</span>
                 <div class="flex flex-wrap gap-5">
                     <a href="blog/index.html" class="footer-link">Blog</a>
                     <a href="pricing.html" class="footer-link" data-i18n="foot-pricing">Preços</a>

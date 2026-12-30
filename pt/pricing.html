@@ -24,7 +24,7 @@
     <link rel="icon" type="image/png" href="../logo-symbol.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../styles.css" />
     <link rel="stylesheet" href="../tw.css" />
 </head>
@@ -38,9 +38,9 @@
                         <span class="brand-wordmark">mancan<span class="text-muted-2">.digital</span></span>
                     </a>
                     <div class="desktop-nav hidden md:flex items-center gap-7">
-                        <a href="index.html#about" class="nav-link" data-i18n="nav-about">Sobre</a>
-                        <a href="index.html#services" class="nav-link" data-i18n="nav-services">Serviços</a>
                         <a href="index.html#products" class="nav-link" data-i18n="nav-products">Produtos</a>
+                        <a href="index.html#services" class="nav-link" data-i18n="nav-services">Serviços</a>
+                        <a href="index.html#about" class="nav-link" data-i18n="nav-about">Sobre</a>
                         <a href="pricing.html" class="nav-link" data-i18n="nav-pricing">Preços</a>
                         <a href="blog/index.html" class="nav-link" data-i18n="nav-blog">Blog</a>
                         <a href="index.html#contact" class="nav-link" data-i18n="nav-contact">Contato</a>
@@ -78,8 +78,8 @@
                     <article class="product-card">
                         <div class="product-tag" data-i18n="pr-soundlock-tag">macOS · Áudio</div>
                         <h3 class="text-2xl font-bold mb-1">SoundLock</h3>
-                        <div class="font-display text-[2rem] font-bold mb-1">Free</div>
-                        <p class="text-[0.92rem] text-muted font-display leading-relaxed mb-4" data-i18n="pr-soundlock-desc">Grátis para baixar e usar. macOS 13+.</p>
+                        <div class="font-display text-[2rem] font-bold mb-1" data-i18n="pr-free">Grátis</div>
+                        <p class="text-[0.92rem] text-muted font-display leading-relaxed mb-4" data-i18n="pr-soundlock-desc">Para macOS 13 ou posterior.</p>
                         <div class="flex flex-wrap gap-3 mt-auto">
                             <a href="products/soundlock.html" class="btn-primary !px-4 !py-2.5 !text-[0.85rem]" data-i18n="pr-view">Ver detalhes</a>
                         </div>
@@ -88,10 +88,10 @@
 
                 <h2 class="text-2xl font-bold mt-14 mb-6" data-i18n="pr-consult-h">Consultoria</h2>
                 <article class="product-card">
-                    <div class="product-tag" data-i18n="pr-consult-tag">Consultoria · Entrega · Híbrido</div>
+                    <div class="product-tag" data-i18n="pr-consult-tag">Consultoria, desenvolvimento ou os dois</div>
                     <h3 class="text-2xl font-bold mb-1" data-i18n="pr-consult-title">Projetos sob medida</h3>
                     <div class="font-display text-[1.4rem] font-semibold mb-1" data-i18n="pr-consult-sub">Orçado por projeto</div>
-                    <p class="text-[0.92rem] text-muted font-display leading-relaxed mb-4" data-i18n="pr-consult-desc">A consultoria é orçada pelo escopo e prazo do projeto: escopo fechado, retainer ou uma combinação dos dois. Envie o problema e o prazo e mandamos um orçamento.</p>
+                    <p class="text-[0.92rem] text-muted font-display leading-relaxed mb-4" data-i18n="pr-consult-desc">O preço depende do escopo e do prazo: projeto de escopo fechado, contrato recorrente ou uma combinação dos dois. Envie o problema e o prazo e mandamos um orçamento.</p>
                     <div class="flex flex-wrap gap-3 mt-auto">
                         <a href="agendar.html" class="btn-primary !px-4 !py-2.5 !text-[0.85rem]" data-i18n="pr-quote">Solicitar orçamento</a>
                         <a href="mailto:info@mancan.digital" class="btn-secondary !px-4 !py-2.5 !text-[0.85rem]">info@mancan.digital</a>
@@ -100,9 +100,9 @@
             </div>
         </main>
 
-        <footer class="border-t border-white/[0.06]">
+        <footer class="border-t border-[var(--brand-border)]">
             <div class="max-w-6xl mx-auto px-6 sm:px-8 py-10 flex flex-wrap justify-between gap-4 items-center">
-                <span class="footer-link" data-i18n="footer-copy">© 2026 mancan.digital · sede no brasil, disponível no mundo todo.</span>
+                <span class="footer-link" data-i18n="footer-copy">© 2026 mancan.digital. Sede no Brasil, atendimento no mundo todo.</span>
                 <div class="flex flex-wrap gap-5">
                     <a href="blog/index.html" class="footer-link">Blog</a>
                     <a href="pricing.html" class="footer-link" data-i18n="foot-pricing">Preços</a>

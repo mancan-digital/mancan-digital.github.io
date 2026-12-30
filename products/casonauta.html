@@ -48,7 +48,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
         rel="stylesheet"
     />
     <link rel="stylesheet" href="../styles.css" />
@@ -57,8 +57,8 @@
 <body class="antialiased">
     <div class="shell">
         <nav class="site-nav">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex items-center justify-between gap-4 h-20">
+            <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                <div class="flex items-center justify-between gap-4 h-[4.5rem]">
                     <a href="../index.html" class="flex items-center gap-3">
                         <span class="brand-mark">
                             <img src="../logo-symbol.png" alt="mancan.digital" class="w-full h-full object-contain" />
@@ -67,9 +67,9 @@
                     </a>
 
                     <div class="desktop-nav hidden md:flex items-center gap-7">
-                        <a href="../index.html#about" class="nav-link" data-i18n="nav-about">About</a>
-                        <a href="../index.html#services" class="nav-link" data-i18n="nav-services">Services</a>
                         <a href="../index.html#products" class="nav-link" data-i18n="nav-products">Products</a>
+                        <a href="../index.html#services" class="nav-link" data-i18n="nav-services">Services</a>
+                        <a href="../index.html#about" class="nav-link" data-i18n="nav-about">About</a>
                         <a href="../pricing.html" class="nav-link" data-i18n="nav-pricing">Pricing</a>
                         <a href="../pt/blog/" class="nav-link" data-i18n="nav-blog">Blog</a>
                         <a href="../index.html#contact" class="nav-link" data-i18n="nav-contact">Contact</a>
@@ -96,9 +96,9 @@
         <div class="mobile-overlay" id="mobile-overlay"></div>
         <div class="mobile-nav" id="mobile-nav">
             <div class="flex flex-col gap-4">
-                <a href="../index.html#about" class="nav-link mobile-link text-lg" data-i18n="nav-about">About</a>
-                <a href="../index.html#services" class="nav-link mobile-link text-lg" data-i18n="nav-services">Services</a>
                 <a href="../index.html#products" class="nav-link mobile-link text-lg" data-i18n="nav-products">Products</a>
+                <a href="../index.html#services" class="nav-link mobile-link text-lg" data-i18n="nav-services">Services</a>
+                <a href="../index.html#about" class="nav-link mobile-link text-lg" data-i18n="nav-about">About</a>
                 <a href="../pricing.html" class="nav-link mobile-link text-lg" data-i18n="nav-pricing">Pricing</a>
                 <a href="../pt/blog/" class="nav-link mobile-link text-lg" data-i18n="nav-blog">Blog</a>
                 <a href="../index.html#contact" class="nav-link mobile-link text-lg" data-i18n="nav-contact">Contact</a>
@@ -117,15 +117,15 @@
 
         <main>
             <header class="pt-10 pb-8 sm:pt-14 sm:pb-12">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
                     <a href="../index.html#products" class="footer-link text-sm font-semibold" data-i18n="cn-back">← mancan.digital</a>
                     <div class="hero-grid mt-6">
-                        <div class="hero-copy fade-in">
+                        <div class="hero-copy">
                             <span class="eyebrow">
                                 <span class="eyebrow-dot"></span>
                                 <span data-i18n="cs-hero-eyebrow">Product · Customer service</span>
                             </span>
-                            <h1 class="mt-6"><img src="assets/casonauta-logo.svg" alt="Casonauta" class="cs-logo cs-logo-lg" width="390" height="100" /></h1>
+                            <h1 class="mt-6"><img src="assets/casonauta-logo-ink.svg" alt="Casonauta" class="cs-logo cs-logo-lg" width="390" height="100" /></h1>
                             <p class="text-xl sm:text-2xl font-bold mt-5" data-i18n="prod-casonauta-tagline">Every case at the center.</p>
                             <p class="hero-sub mt-4" data-i18n="prod-casonauta-desc">Customers, team and providers talk over WhatsApp, Telegram, website and e-mail. Casonauta brings it all into one case, with an owner and a deadline, until it is solved.</p>
                             <div class="mt-8 flex flex-col sm:flex-row gap-3">
@@ -133,7 +133,7 @@
                                 <a href="#demo" class="btn-secondary" data-i18n="prod-casonauta-demo">Watch the demo</a>
                             </div>
                         </div>
-                        <div class="fade-in flex items-center justify-center">
+                        <div class="flex items-center justify-center">
                             <img src="assets/casonauta-cosmonaut.svg" alt="" class="cs-cosmonaut" width="290" height="250" />
                         </div>
                     </div>
@@ -141,22 +141,22 @@
             </header>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="max-w-3xl fade-in">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <div class="max-w-3xl">
                         <span class="section-label" data-i18n="cs-sides-label">Three sides</span>
                         <h2 class="text-3xl sm:text-4xl font-semibold leading-tight mt-4" data-i18n="cs-sides-title">Customer, team and provider in the same case</h2>
                         <p class="mt-5 text-lg text-[var(--brand-muted)]" data-i18n="cs-sides-desc">Whoever coordinates services talks to three sides at once. When each one is in a different app, what was agreed gets lost.</p>
                     </div>
                     <div class="grid md:grid-cols-3 gap-5 sm:gap-6 mt-8">
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="cs-side-1-title">Customer</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="cs-side-1-desc">Writes on the channel they already use and gets the answer right there.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="cs-side-2-title">Team</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="cs-side-2-desc">Knows who owns the case, agrees next steps in internal notes and sees the deadline.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="cs-side-3-title">Provider</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="cs-side-3-desc">Stays on their own WhatsApp, including groups connected by QR code.</p>
                         </article>
@@ -165,8 +165,8 @@
             </section>
 
             <section id="demo" class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="max-w-3xl fade-in">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <div class="max-w-3xl">
                         <span class="section-label" data-i18n="cs-demo-label">Demo</span>
                         <h2 class="text-3xl sm:text-4xl font-semibold leading-tight mt-4" data-i18n="cs-demo-title">Follow one case, from request to solution</h2>
                     </div>
@@ -178,14 +178,14 @@
             </section>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <span class="section-label fade-in" data-i18n="cs-screens-label">Screens</span>
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <span class="section-label" data-i18n="cs-screens-label">Screens</span>
                     <div class="grid lg:grid-cols-2 gap-5 sm:gap-6 mt-8">
-                        <figure class="fade-in">
+                        <figure>
                             <img src="assets/casonauta-conversation.webp" alt="Casonauta conversation screen" class="cs-shot" loading="lazy" decoding="async" width="1600" height="900" />
                             <figcaption class="mt-4 text-sm text-[var(--brand-muted)]" data-i18n="cs-shot-1">Customer messages, the internal note and the deadline in one conversation. Screens shown in Portuguese.</figcaption>
                         </figure>
-                        <figure class="fade-in">
+                        <figure>
                             <img src="assets/casonauta-overview.webp" alt="Casonauta overview screen for coordinators" class="cs-shot" loading="lazy" decoding="async" width="1600" height="900" />
                             <figcaption class="mt-4 text-sm text-[var(--brand-muted)]" data-i18n="cs-shot-2">Coordinators see open conversations and which replies are late or at risk.</figcaption>
                         </figure>
@@ -194,30 +194,30 @@
             </section>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <span class="section-label fade-in" data-i18n="cs-features-label">What it does</span>
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <span class="section-label" data-i18n="cs-features-label">What it does</span>
                     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 mt-8">
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="cs-feat-1-title">Channels on one screen</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="cs-feat-1-desc">Official WhatsApp, WhatsApp by QR code, Telegram, website chat and e-mail, all answered in the same place.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="cs-feat-2-title">Team coordination</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="cs-feat-2-desc">See each person's open conversations, who is on a break and what still needs a reply. Set response goals per department and check service reports.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="cs-feat-3-title">AI with your review</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="cs-feat-3-desc">Summarize conversations, improve text and get suggested replies with their source, to check before sending. Audio is transcribed by OpenAI through your company's own account. You choose what to turn on.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="cs-feat-4-title">Automation</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="cs-feat-4-desc">Build chatbots by connecting blocks, without programming. Send visit reminders over official WhatsApp, and the customer confirms or reschedules with one tap. AI agents are in beta and start turned off. If the customer asks for a person, the team takes over.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="cs-feat-5-title">API</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="cs-feat-5-desc">Message customers from the system you already use and follow the conversation. Works with in-house systems, n8n and Make.</p>
                         </article>
-                        <article class="capability-card fade-in">
+                        <article class="capability-card">
                             <h3 class="text-xl font-bold" data-i18n="cs-feat-6-title">Human support</h3>
                             <p class="mt-3 text-[var(--brand-muted)] font-semibold" data-i18n="cs-feat-6-desc">Write to us by e-mail and a person answers.</p>
                         </article>
@@ -226,8 +226,8 @@
             </section>
 
             <section class="section-stack py-12 sm:py-16 lg:py-20">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="cta-shell fade-in">
+                <div class="max-w-6xl mx-auto px-6 sm:px-8">
+                    <div class="cta-shell">
                         <h2 class="text-3xl sm:text-4xl font-bold leading-tight max-w-2xl mx-auto mb-4" data-i18n="cs-close-title">See it with a case of your own</h2>
                         <p class="text-muted font-display max-w-xl mx-auto mb-8" data-i18n="cs-close-desc">Bring a real case from your company. We show how it would look in Casonauta.</p>
                         <a href="mailto:info@mancan.digital?subject=Casonauta" class="btn-primary" data-i18n="cs-cta-talk">Ask for a demo</a>
@@ -237,7 +237,7 @@
         </main>
 
         <footer class="py-12 border-t border-[var(--brand-border)]">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto px-6 sm:px-8">
                 <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                     <a href="../index.html" class="flex items-center gap-3">
                         <span class="brand-mark !w-10 !h-10 !rounded-xl !p-2">
@@ -246,7 +246,7 @@
                         <span class="brand-wordmark !block">mancan<span class="brand-gradient">.digital</span></span>
                     </a>
                     <p class="text-sm font-semibold text-[var(--brand-muted)]">&copy; 2026 mancan.digital. All rights reserved.</p>
-                    <div class="flex items-center gap-6">
+                    <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
                         <a href="../index.html#products" class="footer-link text-sm" data-i18n="nav-products">Products</a>
                         <a href="../pt/blog/" class="footer-link text-sm">Blog</a>
                         <a href="../pricing.html" class="footer-link text-sm" data-i18n="foot-pricing">Pricing</a>
