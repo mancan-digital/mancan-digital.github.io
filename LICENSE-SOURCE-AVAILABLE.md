@@ -2,8 +2,8 @@ Canonical license text for mancan.digital products. Copy this file (body below,
 without this header, with `{PRODUCT}` and `{REPO}` replaced) into each product
 repository as `LICENSE`.
 
-- Cenna:     {PRODUCT} = Cenna,     {REPO} = https://github.com/lucasmancan/Cenna
-- SoundLock: {PRODUCT} = SoundLock, {REPO} = https://github.com/lucasmancan/SoundLock
+- Cenna:     {PRODUCT} = Cenna,     {REPO} = https://github.com/lumancx/Cenna
+- SoundLock: {PRODUCT} = SoundLock, {REPO} = https://github.com/lumancx/SoundLock
 
 This is a **source-available** license, not an open source license: the source is
 published for inspection and personal use, but redistribution rights are withheld,
