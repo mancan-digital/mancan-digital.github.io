@@ -24,6 +24,13 @@ const PAGES = {
         changefreq: 'monthly',
         priority: '1.0',
     },
+    'products/sp2.html': {
+        titleKey: 's2-meta-title',
+        description:
+            'Guarde os documentos da empresa em um só lugar, pergunte do seu jeito e acompanhe os prazos. 7 dias grátis, sem cartão.',
+        changefreq: 'monthly',
+        priority: '0.9',
+    },
     'products/casonauta.html': {
         titleKey: 'cs-meta-title',
         description:
@@ -97,6 +104,7 @@ const PAGES = {
 const ATTR_PT = {
     'Open menu': 'Abrir menu',
     'Automation pipeline diagram': 'Diagrama de pipeline de automação',
+    'SP2 answering a question about the rent, showing the passage from the contract': 'O SP2 respondendo a uma pergunta sobre o aluguel, com o trecho do contrato',
     'Casonauta conversation screen': 'Tela de conversas do Casonauta',
     'Casonauta overview screen for coordinators': 'Tela de visão geral do Casonauta para quem coordena',
     'Ei, Lara! month screen': 'Tela do mês no Ei, Lara!',
